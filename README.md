@@ -4,7 +4,8 @@
 
 # Hey, I'm Crazy Mei 🩵
 
-<p><b>Building Open-Source AI Video Tools &amp; Pipelines for Faceless Creators</b></p>
+<p><b>Open-Source AI Video Skills &amp; Pipelines for Faceless Creators</b><br>
+<sub>Turn plain text scripts into viral animated videos — zero drawing, zero SaaS fees, 100% MIT open source.</sub></p>
 
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CrazyKaomei)
 [![X/Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CrazyKaomei)
@@ -12,32 +13,30 @@
 
 </div>
 
-Too many people in AI are busy building walled gardens, locking prompts behind paywalls, and selling courses on "secrets" that should be common knowledge.
+Too many people in AI are busy locking simple workflows behind $99/mo paywalls and selling "secret" prompt packs.
 
-I prefer a different path:
+I'm building the opposite:
 
-**Any workflow that unlocks human creativity should belong to everyone.**\
-Zero paywalls. Zero gatekeeping. 100% open source.
+**Creative superpowers shouldn't be gatekept.**\
+No paywalls. No SaaS tax. Just plug-and-play AI skills for Claude Code, Codex, and your favorite agents — so anyone can turn a raw idea into a viral faceless video in minutes.
 
-I build autonomous AI video directors and creative tools so that anyone—regardless of budget or drawing skills—can turn their wildest ideas into viral animations.
-
-Thanks to everyone starring, testing, and co-building these tools with me across the globe. We're just getting started!
+Huge thanks to everyone starring, shipping PRs, and co-building with me worldwide. We're just getting started.
 
 🩵 *So, just vibing with the CYCLE*
 
 ---
 
-### 🎬 Featured Flagship: [Stickman Video Director](https://github.com/kaomei/stickman-video-director)
+### 🎬 Flagship Project: [Stickman Video Director](https://github.com/kaomei/stickman-video-director)
 
-**⭐ 6,000+ Stars on GitHub**
+**⭐ 9,000+ Stars on GitHub · 1,400+ Forks · 20+ Visual Styles · 100% Free (MIT)**
 
-The autonomous AI director that turns plain text scripts into viral, multi-style animated stickman videos—specifically engineered for Faceless YouTube Channels.
+An autonomous AI video director skill for **Claude Code, Codex & more** — engineered from day one to run high-retention Faceless YouTube, Shorts & TikTok channels.
 
-- **Script-to-Video Storytelling**: Automatically turns plain text into storyboards, stickman choreography, character expressions, and comedic timing.
-- **Multi-Style Visual Engine**: Switch seamlessly across diverse art styles (Minimal Line Art, Prehistoric Cave, Comic Meme).
-- **Built for YouTube Automation**: The fastest, 100% free way to run a storytelling channel without showing your face or paying high SaaS fees.
+- **Script → Finished Video**: Automatically handles storyboards, stickman choreography, expressions, voiceover, captions & SFX.
+- **20+ Viral Visual Styles**: Switch effortlessly between Minimal Line Art, Prehistoric Caveman, Dynamic Meme, 1930s Rubber Hose, Retro Pixel Theater, Ghibli, Greek Mythology & more.
+- **Dual Mode (Director + 100% AutoPilot)**: Fine-tune every beat when you want control, or let AutoPilot ship end-to-end.
 
-👉 **[Read the tutorial on X →](https://x.com/CrazyKaomei/status/2102311241046008268)** &nbsp;|&nbsp; **[Join the Telegram community →](https://telegram.me/stickmanskill)**
+👉 **[Join 800+ creators on Telegram →](https://telegram.me/stickmanskill)**
 
 ---
 
@@ -51,30 +50,43 @@ The autonomous AI director that turns plain text scripts into viral, multi-style
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/kaomei/stickman-video-director#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" width="400" alt="Minimal Line Art"></a><br>
-<em>Clean, sharp, Casually Explained vibe.</em>
+<em>Clean, punchy, Casually Explained energy.</em>
 </td>
 <td width="50%" align="center">
 <a href="https://github.com/kaomei/stickman-video-director#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-demo.gif" width="400" alt="Prehistoric Caveman"></a><br>
-<em>Viral storytelling, ancient lore & irony.</em>
+<em>Viral storytelling, ancient lore &amp; dry irony.</em>
 </td>
 </tr>
 </table>
 
 ---
 
-### 🔮 What’s Dropping Next?
+### 🧰 More Open-Source Skills & Creator Tools
 
-I actively design and open-source new video automation skills. Hit **`Follow`** in the top-left to stay updated:
+| Repo | What it does |
+| :--- | :--- |
+| [**hand-drawn-video-prompts**](https://github.com/kaomei/hand-drawn-video-prompts) | Turn scripts into consistent 9:16 chibi storyboards & animation prompts (Flow / Nano Banana) |
+| [**kid-papercraft**](https://github.com/kaomei/kid-papercraft) | 30-second stop-motion origami birthday videos powered by Gemini Omni Flash |
+| [**mouse-pointer-theme-maker**](https://github.com/kaomei/mouse-pointer-theme-maker) | Generate custom macOS & Windows cursor themes from any character or mascot |
+| [**x-baowen**](https://github.com/kaomei/x-baowen) | X long-form writing skill with 6 viral templates & a 100-post tech/AI reference library |
+| [**script-to-card-video**](https://github.com/kaomei/script-to-card-video) | Turn narration scripts into editable 9:16 editorial or neon infographic card videos |
+| [**cover-studio**](https://github.com/kaomei/cover-studio) | All-in-one viral cover selection & generation workflow across platforms |
 
-- [x] **Stickman Video: Director Mode** *(Live · 6 visual styles ready)*
-- [x] **Stickman Video: AutoPilot Mode** *(Live · 8 visual styles ready)*
-- [ ] **Retro Pixel Art Storyteller** *(In the lab · 16-bit nostalgic aesthetic)*
+---
+
+### 🔮 What’s Live & Dropping Next
+
+I ship new open-source creator skills and visual styles every week. Hit **`Follow`** in the top-left so you don't miss the next drop:
+
+- [x] **Stickman Video: Director & AutoPilot Dual Mode** *(Live · 20+ visual styles)*
+- [x] **New Style Drops** *(Live · Dynamic Meme, 1930s Rubber Hose, Retro Pixel Theater, Ghibli, Greek Mythology)*
+- [ ] **More Viral Faceless Niches** *(In the lab · new code-driven animation styles)*
 - [ ] **1-Click Faceless Shorts Publisher** *(Experimental · auto-export to YouTube & TikTok)*
 
 ---
 
 ### 🌐 Let’s Connect
 
-- 🐦 [**X**](https://x.com/CrazyKaomei): Daily AI tutorials, video automation tips, and zero-bullshit workflows.
-- 📺 [**YouTube**](https://www.youtube.com/@CrazyKaomei): Full-length build logs, step-by-step tutorials & case studies.
-- 💬 [**Contact**](https://telegram.me/CrazyKaomei): Say hello, request new visual styles, or discuss collaborations.
+- 🐦 [**X (@CrazyKaomei)**](https://x.com/CrazyKaomei): Daily AI tutorials, viral video breakdowns & zero-BS workflows.
+- 📺 [**YouTube**](https://www.youtube.com/@CrazyKaomei): Full-length build logs, demos & step-by-step tutorials.
+- 💬 [**Telegram**](https://telegram.me/CrazyKaomei): Say hi, request a new visual style, or talk collabs.
