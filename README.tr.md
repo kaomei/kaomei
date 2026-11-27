@@ -16,7 +16,9 @@ Yapay zekâ dünyasında çok fazla kişi basit iş akışlarını aylık 99 dol
 
 Ben tam tersini inşa ediyorum:
 
-**Yaratıcılık ödeme duvarına hapsedilmemeli.**Ödeme duvarı yok. Abartılı SaaS vergisi yok.
+**Yaratıcılık ödeme duvarına hapsedilmemeli.**
+
+Ödeme duvarı yok. Abartılı SaaS vergisi yok.
 
 Claude Code, Codex ve sevdiğin AI ajanlarına tak-çalıştır şeklinde eklenen açık kaynak skill’ler geliştiriyorum — böylece herkes ham bir fikri dakikalar içinde viral bir faceless videoya dönüştürebilir.
 

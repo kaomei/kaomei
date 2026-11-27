@@ -16,7 +16,9 @@ Tem gente demais no mundo de IA trancando workflows simples atrás de mensalidad
 
 Eu estou construindo o oposto disso:
 
-**Superpoderes criativos não deveriam ter portão fechado.**Sem paywall. Sem mensalidade absurda de SaaS.
+**Superpoderes criativos não deveriam ter portão fechado.**
+
+Sem paywall. Sem mensalidade absurda de SaaS.
 
 Skills de IA prontos para plugar no Claude Code, Codex e nos seus agentes favoritos — para qualquer pessoa transformar uma ideia bruta em um vídeo viral de canal dark em minutos.
 

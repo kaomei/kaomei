@@ -16,7 +16,9 @@ Dans le monde de l’IA, trop de gens enferment des workflows tout simples derri
 
 Moi, je construis exactement l’inverse :
 
-**La créativité ne devrait jamais être verrouillée derrière un paywall.**Zéro paywall. Zéro taxe SaaS.
+**La créativité ne devrait jamais être verrouillée derrière un paywall.**
+
+Zéro paywall. Zéro taxe SaaS.
 
 Des skills IA prêts à l’emploi pour Claude Code, Codex et vos agents préférés — pour que n’importe qui puisse transformer une idée brute en vidéo faceless virale en quelques minutes.
 

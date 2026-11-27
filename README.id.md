@@ -16,7 +16,9 @@ Terlalu banyak orang di dunia AI sibuk mengunci workflow sederhana di balik payw
 
 Saya membangun kebalikannya:
 
-**Kreativitas tidak seharusnya dikunci di balik biaya mahal.**Tanpa paywall. Tanpa langganan SaaS yang mencekik.
+**Kreativitas tidak seharusnya dikunci di balik biaya mahal.**
+
+Tanpa paywall. Tanpa langganan SaaS yang mencekik.
 
 Cukup skill AI siap pakai untuk Claude Code, Codex, dan agen favoritmu — biar siapa pun bisa mengubah ide mentah menjadi video faceless yang viral dalam hitungan menit.
 
