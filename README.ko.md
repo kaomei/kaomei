@@ -4,7 +4,7 @@
 
 # 안녕하세요, Crazy Mei입니다 🩵
 
-<p><b>얼굴을 드러내지 않는 크리에이터를 위한 오픈소스 AI 영상 도구와 제작 파이프라인 개발</b></p>
+<p><b>얼굴 없는(Faceless) 크리에이터를 위한 오픈소스 AI 영상 스킬 &amp; 제작 파이프라인</b></p>
 
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CrazyKaomei)
 [![X/Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CrazyKaomei)
@@ -12,16 +12,15 @@
 
 </div>
 
-AI 업계에는 닫힌 생태계를 만들고, 프롬프트를 유료 장벽 뒤에 숨기고, 누구나 알아야 할 지식을 '비밀'이라며 강의로 파는 데 몰두하는 사람이 너무 많습니다.
+요즘 AI 판을 보면 간단한 워크플로우에도 월 $99 구독료 벽을 세우고, "비공개 프롬프트 팩"을 파는 경우가 너무 많습니다.
 
-저는 다른 길을 택하고 싶습니다.
+저는 반대로 가려 합니다.
 
-**사람의 창의력을 펼쳐 주는 워크플로는 모두의 것이어야 합니다.**\
-유료 장벽 없이. 지식 독점 없이. 100% 오픈소스.
+**창작의 무기는 누구나 쓸 수 있어야 합니다.**유료 장벽 없음. 부담스러운 SaaS 구독료 없음.
 
-예산이나 그림 실력에 상관없이 누구나 기발한 아이디어를 널리 퍼지는 애니메이션으로 만들 수 있도록, 자율형 AI 영상 감독과 창작 도구를 개발합니다.
+Claude Code, Codex 등 자주 쓰는 AI 에이전트에 바로 꽂아 쓰는 오픈소스 스킬로, 누구나 날것의 아이디어 하나로 몇 분 만에 터지는 얼굴 없는 영상을 만들 수 있게 돕고 있습니다.
 
-전 세계에서 스타를 눌러 주고, 테스트하고, 함께 도구를 만들어 가는 모든 분께 감사해요. 이제 시작입니다!
+전 세계에서 Star를 눌러주고 PR을 보내며 함께 만들어 가는 모든 분들께 진심으로 감사드립니다. 이제 막 시작했을 뿐입니다.
 
 🩵 *So, just vibing with the CYCLE*
 
@@ -29,15 +28,15 @@ AI 업계에는 닫힌 생태계를 만들고, 프롬프트를 유료 장벽 뒤
 
 ### 🎬 대표 플래그십: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md)
 
-**⭐ GitHub 스타 6,000+**
+**⭐ GitHub 9,000+ Stars · 1,400+ Forks · 20+ 비주얼 스타일 · 100% 무료 오픈소스 (MIT)**
 
-일반 텍스트 대본을 다양한 화풍의 바이럴 스틱맨 애니메이션 영상으로 바꾸는 자율 AI 감독 — 얼굴을 드러내지 않는 YouTube 채널을 위해 특별히 설계되었습니다.
+**Claude Code, Codex 등**을 위한 자율형 AI 영상 디렉터 스킬 — 높은 시청 지속 시간을 뽑아내는 얼굴 없는 유튜브·쇼츠·틱톡 채널에 맞춰 처음부터 설계했습니다.
 
-- **대본에서 영상으로 이어지는 스토리텔링**: 일반 텍스트를 스토리보드, 스틱맨 동작 구성, 캐릭터 표정, 코미디 타이밍으로 자동 변환합니다.
-- **다양한 화풍의 비주얼 엔진**: 미니멀 라인 아트, 선사시대 동굴, 코믹 밈 등 다양한 화풍을 매끄럽게 전환합니다.
-- **YouTube 자동화를 위한 설계**: 얼굴 공개나 높은 SaaS 비용 없이 스토리텔링 채널을 운영하는 가장 빠른 100% 무료 방법입니다.
+- **대본 → 완성 영상 한 번에**: 스토리보드, 스틱맨 동작 연출, 표정 변화, 내레이션, 자막, 효과음(SFX)까지 자동 처리.
+- **20가지 이상의 바이럴 화풍**: 미니멀 라인 아트, 선사시대 동굴인, 다이내믹 밈, 1930년대 러버호스, 레트로 픽셀 극장, 지브리풍, 그리스 신화풍 등을 자유롭게 전환.
+- **듀얼 모드 (Director + 100% AutoPilot)**: 컷마다 디테일을 만지고 싶을 땐 Director 모드, 처음부터 끝까지 자동 양산하고 싶을 땐 AutoPilot 모드로 바로 뽑아냅니다.
 
-👉 **[X에서 제작 튜토리얼 읽기 →](https://x.com/CrazyKaomei/status/2102311241046008268)** &nbsp;|&nbsp; **[Telegram 커뮤니티 참여 →](https://telegram.me/stickmanskill)**
+👉 **[800명+ 크리에이터 Telegram 커뮤니티 참여하기 →](https://telegram.me/stickmanskill)**
 
 ---
 
@@ -51,30 +50,43 @@ AI 업계에는 닫힌 생태계를 만들고, 프롬프트를 유료 장벽 뒤
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" width="400" alt="미니멀 라인 아트"></a><br>
-<em>깔끔하고 선명한 Casually Explained 감성.</em>
+<em>깔끔하고 임팩트 있는 Casually Explained 감성.</em>
 </td>
 <td width="50%" align="center">
 <a href="https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-demo.gif" width="400" alt="선사시대 동굴인"></a><br>
-<em>바이럴 스토리텔링, 고대 설화와 아이러니.</em>
+<em>고대 썰과 블랙 코미디가 어우러진 바이럴 스토리텔링.</em>
 </td>
 </tr>
 </table>
 
 ---
 
-### 🔮 다음에는 무엇이 나올까요?
+### 🧰 더 많은 오픈소스 스킬 & 크리에이터 도구
 
-새로운 영상 자동화 Skills를 꾸준히 설계하고 오픈소스로 공개합니다. 왼쪽 위의 **`Follow`**를 눌러 업데이트를 받아보세요:
-
-- [x] **Stickman Video: 디렉터 모드** *(출시 완료 · 6가지 화풍 사용 가능)*
-- [x] **Stickman Video: AutoPilot 모드** *(출시됨 · 8가지 화풍 사용 가능)*
-- [ ] **레트로 픽셀 아트 스토리텔러** *(개발 중 · 16-bit 감성의 향수 어린 미학)*
-- [ ] **원클릭 얼굴 비공개 Shorts 게시 도구** *(실험 중 · YouTube 및 TikTok용 자동 내보내기)*
+| 저장소 | 주요 기능 |
+| :--- | :--- |
+| [**hand-drawn-video-prompts**](https://github.com/kaomei/hand-drawn-video-prompts) | 대본을 일관된 9:16 SD 캐릭터 손그림 스토리보드 및 영상 프롬프트로 변환 (Flow / Nano Banana) |
+| [**kid-papercraft**](https://github.com/kaomei/kid-papercraft) | Gemini Omni Flash로 만드는 30초 종이접기 스톱모션 생일 축하 영상 스킬 |
+| [**mouse-pointer-theme-maker**](https://github.com/kaomei/mouse-pointer-theme-maker) | 원하는 캐릭터나 마스코트로 macOS · Windows 커스텀 마우스 커서 테마 제작 |
+| [**x-baowen**](https://github.com/kaomei/x-baowen) | 6가지 바이럴 템플릿과 100편의 AI/테크 레퍼런스를 담은 X 장문 글쓰기 스킬 |
+| [**script-to-card-video**](https://github.com/kaomei/script-to-card-video) | 내레이션 대본을 편집 가능한 9:16 에디토리얼·네온 인포그래픽 카드 영상으로 변환 |
+| [**cover-studio**](https://github.com/kaomei/cover-studio) | 전 플랫폼 클릭을 부르는 썸네일·커버 기획 및 생성 올인원 워크플로우 |
 
 ---
 
-### 🌐 함께 소통해요
+### 🔮 현재 공개됨 & 다음 업데이트
 
-- 🐦 [**X**](https://x.com/CrazyKaomei): 매일 전하는 AI 튜토리얼, 영상 자동화 팁, 군더더기 없는 실용 워크플로.
-- 📺 [**YouTube**](https://www.youtube.com/@CrazyKaomei): 전체 제작 기록, 단계별 튜토리얼과 사례 연구.
-- 💬 [**연락**](https://telegram.me/CrazyKaomei): 인사를 나누고, 새로운 화풍을 요청하거나 협업을 논의해요.
+매주 새로운 크리에이터용 오픈소스 스킬과 화풍을 공개하고 있습니다. 왼쪽 상단의 **`Follow`**를 눌러 다음 드롭을 놓치지 마세요:
+
+- [x] **Stickman Video: Director & AutoPilot 듀얼 모드** *(공개됨 · 20+ 비주얼 스타일)*
+- [x] **신규 화풍 업데이트** *(공개됨 · 다이내믹 밈, 1930년대 러버호스, 레트로 픽셀 극장, 지브리풍, 그리스 신화풍)*
+- [ ] **더 많은 얼굴 없는 바이럴 니치 장르** *(실험실 개발 중 · 신규 코드 기반 애니메이션 스타일)*
+- [ ] **원클릭 쇼츠 자동 퍼블리셔** *(실험 중 · YouTube & TikTok 자동 내보내기)*
+
+---
+
+### 🌐 소통하기
+
+- 🐦 [**X (@CrazyKaomei)**](https://x.com/CrazyKaomei): 실전 AI 튜토리얼, 바이럴 영상 해부, 군더더기 없는 실무 워크플로우.
+- 📺 [**YouTube**](https://www.youtube.com/@CrazyKaomei): 전체 제작 로그, 데모 영상, 단계별 가이드.
+- 💬 [**Telegram**](https://telegram.me/CrazyKaomei): 가벼운 인사, 새로운 화풍 요청, 협업 문의 환영합니다.

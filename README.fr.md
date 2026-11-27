@@ -2,9 +2,9 @@
 
 [🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [**🇫🇷 FR**](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
 
-# Salut, je suis Crazy Mei 🩵
+# Salut, moi c’est Crazy Mei 🩵
 
-<p><b>Des outils et pipelines vidéo IA open source pour les créateurs qui ne se montrent pas à l’écran</b></p>
+<p><b>Skills &amp; pipelines vidéo IA open source pour les créateurs faceless</b></p>
 
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CrazyKaomei)
 [![X/Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CrazyKaomei)
@@ -12,36 +12,35 @@
 
 </div>
 
-Dans l’IA, trop de gens s’emploient à bâtir des écosystèmes fermés, à réserver les prompts à ceux qui paient et à vendre des formations sur des « secrets » qui devraient être accessibles à tous.
+Dans le monde de l’IA, trop de gens enferment des workflows tout simples derrière des abonnements à 99 $/mois ou vendent des packs de prompts « secrets ».
 
-Je préfère une autre voie :
+Moi, je construis exactement l’inverse :
 
-**Tout workflow qui libère la créativité humaine devrait appartenir à tout le monde.**\
-Aucune barrière payante. Aucun savoir réservé à quelques-uns. 100 % open source.
+**La créativité ne devrait jamais être verrouillée derrière un paywall.**Zéro paywall. Zéro taxe SaaS.
 
-Je développe des réalisateurs vidéo IA autonomes et des outils créatifs pour que chacun puisse transformer ses idées les plus folles en animations virales, quels que soient son budget ou son niveau en dessin.
+Des skills IA prêts à l’emploi pour Claude Code, Codex et vos agents préférés — pour que n’importe qui puisse transformer une idée brute en vidéo faceless virale en quelques minutes.
 
-Merci à toutes celles et ceux qui, aux quatre coins du monde, ajoutent une étoile, testent ces outils et les construisent avec moi. Ce n’est que le début !
+Un immense merci à toutes celles et ceux qui mettent des étoiles, ouvrent des PR et co-construisent ces outils aux quatre coins du monde. Ce n’est que le début.
 
 🩵 *So, just vibing with the CYCLE*
 
 ---
 
-### 🎬 Projet phare à découvrir: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.fr.md)
+### 🎬 Projet phare : [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.fr.md)
 
-**⭐ Plus de 6 000 étoiles sur GitHub**
+**⭐ 9 000+ Stars sur GitHub · 1 400+ Forks · 20+ styles visuels · 100 % gratuit (MIT)**
 
-Le réalisateur IA autonome qui transforme de simples scripts texte en vidéos animées de bonshommes bâtons virales et multistyles — spécialement conçu pour les chaînes YouTube sans visage.
+Un skill de réalisateur vidéo IA autonome pour **Claude Code, Codex & plus** — conçu dès le départ pour faire décoller des chaînes YouTube, Shorts et TikTok sans jamais montrer son visage.
 
-- **Du script à la narration vidéo**: Transforme automatiquement un texte simple en storyboards, chorégraphies de bonshommes bâtons, expressions des personnages et rythme comique.
-- **Moteur visuel multistyle**: Passez sans transition entre plusieurs styles (trait minimaliste, grotte préhistorique, mèmes en BD).
-- **Conçu pour l’automatisation YouTube**: Le moyen le plus rapide et 100 % gratuit de gérer une chaîne de récits sans montrer votre visage ni payer des frais SaaS élevés.
+- **Du script à la vidéo finale** : génère automatiquement le storyboard, les animations stickman, les expressions, la voix off, les sous-titres et les effets sonores.
+- **20+ styles visuels viraux** : passez en un clin d’œil du trait minimaliste à l’homme des cavernes, au style Meme dynamique, au cartoon années 1930 (Rubber Hose), au pixel art rétro, au style Ghibli ou à la mythologie grecque.
+- **Double mode (Director + 100 % AutoPilot)** : affinez chaque rythme quand vous voulez garder la main, ou laissez AutoPilot produire de bout en bout.
 
-👉 **[Lire le tutoriel sur X →](https://x.com/CrazyKaomei/status/2102311241046008268)** &nbsp;|&nbsp; **[Rejoindre la communauté Telegram →](https://telegram.me/stickmanskill)**
+👉 **[Rejoindre 800+ créateurs sur Telegram →](https://telegram.me/stickmanskill)**
 
 ---
 
-### 🎨 Galerie des styles visuels
+### 🎨 Galerie de styles visuels
 
 <table width="100%">
 <tr>
@@ -51,30 +50,43 @@ Le réalisateur IA autonome qui transforme de simples scripts texte en vidéos a
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/kaomei/stickman-video-director/blob/main/README.fr.md#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" width="400" alt="Trait minimaliste"></a><br>
-<em>Épuré, net, dans l’esprit de Casually Explained.</em>
+<em>Propre, percutant, dans l’esprit Casually Explained.</em>
 </td>
 <td width="50%" align="center">
 <a href="https://github.com/kaomei/stickman-video-director/blob/main/README.fr.md#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-demo.gif" width="400" alt="Homme des cavernes préhistorique"></a><br>
-<em>Récits viraux, légendes anciennes et ironie.</em>
+<em>Storytelling viral, récits anciens et ironie pince-sans-rire.</em>
 </td>
 </tr>
 </table>
 
 ---
 
-### 🔮 Quoi de neuf bientôt ?
+### 🧰 Autres skills & outils open source
 
-Je conçois et publie régulièrement de nouveaux Skills d’automatisation vidéo en open source. Cliquez sur **`Follow`** en haut à gauche pour suivre les nouveautés :
+| Dépôt | Ce qu’il fait |
+| :--- | :--- |
+| [**hand-drawn-video-prompts**](https://github.com/kaomei/hand-drawn-video-prompts) | Transforme vos scripts en storyboards chibi 9:16 cohérents et prompts d’animation (Flow / Nano Banana) |
+| [**kid-papercraft**](https://github.com/kaomei/kid-papercraft) | Vidéos d’anniversaire de 30 s en origami stop-motion propulsées par Gemini Omni Flash |
+| [**mouse-pointer-theme-maker**](https://github.com/kaomei/mouse-pointer-theme-maker) | Crée des thèmes de curseur personnalisés pour macOS & Windows à partir de n’importe quel personnage |
+| [**x-baowen**](https://github.com/kaomei/x-baowen) | Skill d’écriture d’articles longs sur X avec 6 templates viraux et 100 références tech/IA |
+| [**script-to-card-video**](https://github.com/kaomei/script-to-card-video) | Convertit un script voix off en vidéo carte animée 9:16 éditable (style éditorial ou néon) |
+| [**cover-studio**](https://github.com/kaomei/cover-studio) | Workflow tout-en-un pour choisir et générer des couvertures et miniatures virales multi-plateformes |
 
-- [x] **Stickman Video : mode réalisateur** *(Disponible · 6 styles visuels prêts à l’emploi)*
-- [x] **Stickman Video : mode AutoPilot** *(Disponible · 8 styles visuels prêts à l’emploi)*
-- [ ] **Narrateur en pixel art rétro** *(En développement · esthétique nostalgique 16-bit)*
-- [ ] **Publication de Shorts sans visage en un clic** *(Expérimental · export automatique vers YouTube et TikTok)*
+---
+
+### 🔮 Déjà en ligne & prochains drops
+
+Je publie chaque semaine de nouveaux skills open source et de nouveaux styles visuels. Cliquez sur **`Follow`** en haut à gauche pour ne rien rater :
+
+- [x] **Stickman Video : Double mode Director & AutoPilot** *(En ligne · 20+ styles visuels)*
+- [x] **Nouveaux styles** *(En ligne · Dynamic Meme, Rubber Hose années 30, Pixel Theater rétro, Ghibli, Mythologie grecque)*
+- [ ] **Nouvelles niches faceless virales** *(Au labo · nouveaux styles d’animation pilotés par le code)*
+- [ ] **Publication Shorts en 1 clic** *(Expérimental · export automatique vers YouTube & TikTok)*
 
 ---
 
 ### 🌐 Restons en contact
 
-- 🐦 [**X**](https://x.com/CrazyKaomei): Tutoriels IA quotidiens, conseils d’automatisation vidéo et workflows sans blabla.
-- 📺 [**YouTube**](https://www.youtube.com/@CrazyKaomei): Journaux de création complets, tutoriels pas à pas et études de cas.
-- 💬 [**Contact**](https://telegram.me/CrazyKaomei): Dites bonjour, demandez de nouveaux styles visuels ou discutons d’une collaboration.
+- 🐦 [**X (@CrazyKaomei)**](https://x.com/CrazyKaomei) : tutos IA quotidiens, décryptages de vidéos virales et workflows sans blabla.
+- 📺 [**YouTube**](https://www.youtube.com/@CrazyKaomei) : coulisses de construction, démos et tutoriels pas à pas.
+- 💬 [**Telegram**](https://telegram.me/CrazyKaomei) : passez dire bonjour, proposez un nouveau style visuel ou parlez collab.

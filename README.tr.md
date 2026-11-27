@@ -4,7 +4,7 @@
 
 # Selam, ben Crazy Mei 🩵
 
-<p><b>Yüzünü Göstermeyen İçerik Üreticileri İçin Açık Kaynaklı Yapay Zekâ Video Araçları ve Üretim İş Akışları</b></p>
+<p><b>Yüzünü göstermeyen (Faceless) içerik üreticileri için açık kaynak AI video skill’leri ve üretim hatları</b></p>
 
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CrazyKaomei)
 [![X/Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CrazyKaomei)
@@ -12,32 +12,31 @@
 
 </div>
 
-Yapay zekâ dünyasında çok fazla insan kapalı ekosistemler kurmakla, promptları ödeme duvarlarının arkasına kilitlemekle ve herkesin bilmesi gereken bilgileri "sır" diye kurslarda satmakla meşgul.
+Yapay zekâ dünyasında çok fazla kişi basit iş akışlarını aylık 99 dolarlık ödeme duvarlarının arkasına kilitleyip “gizli” prompt paketleri satmakla meşgul.
 
-Ben farklı bir yol seçiyorum:
+Ben tam tersini inşa ediyorum:
 
-**İnsanın yaratıcılığını özgür bırakan her iş akışı herkesin olmalı.**\
-Ödeme duvarı yok. Bilgiyi saklamak yok. %100 açık kaynak.
+**Yaratıcılık ödeme duvarına hapsedilmemeli.**Ödeme duvarı yok. Abartılı SaaS vergisi yok.
 
-Bütçesi ya da çizim becerisi ne olursa olsun herkes en çılgın fikirlerini viral animasyonlara dönüştürebilsin diye otonom yapay zekâ video yönetmenleri ve yaratıcı araçlar geliştiriyorum.
+Claude Code, Codex ve sevdiğin AI ajanlarına tak-çalıştır şeklinde eklenen açık kaynak skill’ler geliştiriyorum — böylece herkes ham bir fikri dakikalar içinde viral bir faceless videoya dönüştürebilir.
 
-Dünyanın dört bir yanından yıldız veren, test eden ve bu araçları benimle birlikte geliştiren herkese teşekkürler. Daha yeni başlıyoruz!
+Dünyanın dört bir yanından yıldız veren, PR gönderen ve bu araçları benimle birlikte büyüten herkese kocaman teşekkürler. Daha yeni başlıyoruz.
 
 🩵 *So, just vibing with the CYCLE*
 
 ---
 
-### 🎬 Öne Çıkan Amiral Gemisi: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.tr.md)
+### 🎬 Amiral Gemisi: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.tr.md)
 
-**⭐ GitHub’da 6.000+ Yıldız**
+**⭐ GitHub’da 9.000+ Yıldız · 1.400+ Fork · 20+ Görsel Stil · %100 Ücretsiz (MIT)**
 
-Düz metin senaryolarını viral, çok stilli çöp adam animasyon videolarına dönüştüren otonom AI yönetmeni — özellikle yüz göstermeyen YouTube kanalları için tasarlandı.
+**Claude Code, Codex ve daha fazlası** için geliştirilen otonom AI video yönetmeni skill’i — yüksek izlenme süresine sahip faceless YouTube, Shorts ve TikTok kanalları için sıfırdan tasarlandı.
 
-- **Senaryodan Videoya Hikâye Anlatımı**: Düz metni otomatik olarak storyboard’lara, çöp adam koreografisine, karakter ifadelerine ve komedi zamanlamasına dönüştürür.
-- **Çok Stilli Görsel Motor**: Minimal çizgi sanatı, tarih öncesi mağara ve çizgi roman mizahı gibi farklı stiller arasında sorunsuz geçiş yapın.
-- **YouTube Otomasyonu İçin Tasarlandı**: Yüzünüzü göstermeden veya yüksek SaaS ücretleri ödemeden bir hikâye kanalı yönetmenin en hızlı ve %100 ücretsiz yolu.
+- **Senaryo → Hazır Video**: Storyboard, çöp adam koreografisi, mimikler, seslendirme, altyazı ve ses efektlerini (SFX) otomatik halleder.
+- **20+ Viral Görsel Stil**: Minimal Çizgi Sanatı, Tarih Öncesi Mağara İnsanı, Dinamik Meme, 1930’lar Rubber Hose, Retro Piksel Tiyatrosu, Ghibli, Yunan Mitolojisi ve daha fazlası arasında tek tıkla geçiş yap.
+- **Çift Mod (Director + %100 AutoPilot)**: Her sahneye ince ayar çekmek istediğinde Director, baştan sona otomatik üretim istediğinde AutoPilot modunu kullan.
 
-👉 **[X’te eğitimi okuyun →](https://x.com/CrazyKaomei/status/2102311241046008268)** &nbsp;|&nbsp; **[Telegram topluluğuna katılın →](https://telegram.me/stickmanskill)**
+👉 **[800+ içerik üreticisinin yer aldığı Telegram topluluğuna katıl →](https://telegram.me/stickmanskill)**
 
 ---
 
@@ -51,30 +50,43 @@ Düz metin senaryolarını viral, çok stilli çöp adam animasyon videolarına 
 <tr>
 <td width="50%" align="center">
 <a href="https://github.com/kaomei/stickman-video-director/blob/main/README.tr.md#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" width="400" alt="Minimal Çizgi Sanatı"></a><br>
-<em>Temiz, net, Casually Explained havasında.</em>
+<em>Temiz, vurucu, Casually Explained havasında.</em>
 </td>
 <td width="50%" align="center">
 <a href="https://github.com/kaomei/stickman-video-director/blob/main/README.tr.md#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-demo.gif" width="400" alt="Tarih Öncesi Mağara İnsanı"></a><br>
-<em>Viral hikâyeler, eski efsaneler ve ironi.</em>
+<em>Viral hikâye anlatımı, kadim efsaneler ve ince ironi.</em>
 </td>
 </tr>
 </table>
 
 ---
 
-### 🔮 Sırada Ne Var?
+### 🧰 Diğer Açık Kaynak Skill ve Araçlar
 
-Aktif olarak yeni video otomasyon Skill’leri tasarlıyor ve açık kaynak olarak paylaşıyorum. Güncel kalmak için sol üstteki **`Follow`** düğmesine tıklayın:
+| Repo | Ne işe yarar? |
+| :--- | :--- |
+| [**hand-drawn-video-prompts**](https://github.com/kaomei/hand-drawn-video-prompts) | Metinleri tutarlı 9:16 chibi el çizimi storyboard ve animasyon prompt’larına dönüştürür (Flow / Nano Banana) |
+| [**kid-papercraft**](https://github.com/kaomei/kid-papercraft) | Gemini Omni Flash destekli 30 saniyelik stop-motion origami doğum günü videoları |
+| [**mouse-pointer-theme-maker**](https://github.com/kaomei/mouse-pointer-theme-maker) | İstediğin karakter veya maskottan özel macOS & Windows imleç temaları üretir |
+| [**x-baowen**](https://github.com/kaomei/x-baowen) | 6 viral şablon ve 100 teknoloji/AI referans yazısıyla X uzun içerik yazma skill’i |
+| [**script-to-card-video**](https://github.com/kaomei/script-to-card-video) | Anlatım metinlerini düzenlenebilir 9:16 editoryal veya neon infografik kart videolarına çevirir |
+| [**cover-studio**](https://github.com/kaomei/cover-studio) | Tüm platformlar için viral kapak seçimi ve üretim iş akışı |
 
-- [x] **Stickman Video: Yönetmen Modu** *(Yayında · 6 görsel stil hazır)*
-- [x] **Stickman Video: AutoPilot Modu** *(Yayında · 8 görsel stil kullanıma hazır)*
-- [ ] **Retro Piksel Sanatı Hikâye Anlatıcısı** *(Geliştirme aşamasında · nostaljik 16-bit estetiği)*
-- [ ] **Tek Tıkla Yüz Göstermeyen Shorts Yayınlayıcısı** *(Deneysel · YouTube ve TikTok için otomatik dışa aktarma)*
+---
+
+### 🔮 Yayında Olanlar & Sıradakiler
+
+Her hafta yeni açık kaynak içerik üretici skill’leri ve görsel stiller yayınlıyorum. Yeni paylaşımları kaçırmamak için sol üstten **`Follow`** butonuna tıkla:
+
+- [x] **Stickman Video: Director & AutoPilot Çift Mod** *(Yayında · 20+ görsel stil)*
+- [x] **Yeni Stil Güncellemeleri** *(Yayında · Dinamik Meme, 1930’lar Rubber Hose, Retro Piksel Tiyatrosu, Ghibli, Yunan Mitolojisi)*
+- [ ] **Daha Fazla Viral Faceless Nişi** *(Laboratuvarda · kod tabanlı yeni animasyon stilleri)*
+- [ ] **Tek Tıkla Faceless Shorts Yayınlayıcı** *(Deneysel · YouTube & TikTok’a otomatik aktarım)*
 
 ---
 
 ### 🌐 İletişimde Kalalım
 
-- 🐦 [**X**](https://x.com/CrazyKaomei): Günlük AI eğitimleri, video otomasyon ipuçları ve laf kalabalığı olmayan iş akışları.
-- 📺 [**YouTube**](https://www.youtube.com/@CrazyKaomei): Eksiksiz yapım günlükleri, adım adım eğitimler ve vaka çalışmaları.
-- 💬 [**İletişim**](https://telegram.me/CrazyKaomei): Merhaba deyin, yeni görsel stiller talep edin veya iş birliği için iletişime geçin.
+- 🐦 [**X (@CrazyKaomei)**](https://x.com/CrazyKaomei): Günlük AI rehberleri, viral video analizleri ve laf kalabalığı olmayan iş akışları.
+- 📺 [**YouTube**](https://www.youtube.com/@CrazyKaomei): Detaylı geliştirme günlükleri, demolar ve adım adım eğitimler.
+- 💬 [**Telegram**](https://telegram.me/CrazyKaomei): Selam ver, yeni görsel stil iste veya iş birliği konuşalım.
