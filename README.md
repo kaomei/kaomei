@@ -16,7 +16,8 @@ Too many people in AI are busy locking simple workflows behind $99/mo paywalls a
 
 I'm building the opposite:
 
-**Creative superpowers shouldn't be gatekept.**\
+**Creative superpowers shouldn't be gatekept.**
+
 No paywalls. No SaaS tax.
 
 Just plug-and-play AI skills for Claude Code, Codex, and your favorite agents — so anyone can turn a raw idea into a viral faceless video in minutes.
