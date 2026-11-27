@@ -4,8 +4,7 @@
 
 # Hey, I'm Crazy Mei 🩵
 
-<p><b>Open-Source AI Video Skills &amp; Pipelines for Faceless Creators</b><br>
-<sub>Turn plain text scripts into viral animated videos — zero drawing, zero SaaS fees, 100% MIT open source.</sub></p>
+<p><b>Open-Source AI Video Skills &amp; Pipelines for Faceless Creators</b></p>
 
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CrazyKaomei)
 [![X/Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CrazyKaomei)
