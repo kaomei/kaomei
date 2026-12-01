@@ -12,17 +12,17 @@
 
 </div>
 
-Too many people in AI are busy locking simple workflows behind $99/mo paywalls and selling "secret" prompt packs.
+For thirty years, the internet gave everyone a voice — yet kept the studio behind locked doors.
 
-I'm building the opposite:
+Every wave of technology lights up the skyline, while leaving too many people standing just outside the light — spending most of their lives simply trying to get by, carrying stories that never get told.
 
-**Creative superpowers shouldn't be gatekept.**
+I want to hand the keys back to the individual.
 
-No paywalls. No SaaS tax.
+Here, I craft open-source AI video pipelines and agent skills for **Claude Code, Codex & more** — built completely in the open, so that a spark of curiosity, a sense of taste, and a plain text script are enough to bring a world to life.
 
-Just plug-and-play AI skills for Claude Code, Codex, and your favorite agents — so anyone can turn a raw idea into a viral faceless video in minutes.
+The future isn't something we wait for; it's something we shape together. Every week, new visual styles, experiments, and tools take form here — co-built with makers from every corner of the globe.
 
-Huge thanks to everyone starring, shipping PRs, and co-building with me worldwide. We're just getting started.
+If you believe creativity belongs in the open, hit **`Follow`** and walk this road with us.
 
 🩵 *So, just vibing with the CYCLE*
 

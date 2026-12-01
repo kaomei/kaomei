@@ -12,17 +12,17 @@
 
 </div>
 
-Terlalu banyak orang di dunia AI sibuk mengunci workflow sederhana di balik paywall $99/bulan dan menjual paket prompt "rahasia".
+Selama tiga puluh tahun, internet memberi suara bagi semua orang — namun tetap mengunci pintu studionya.
 
-Saya membangun kebalikannya:
+Setiap gelombang teknologi menerangi cakrawala, tetapi meninggalkan terlalu banyak orang berdiri tepat di luar sorot cahaya — menghabiskan sebagian besar hidupnya sekadar untuk bertahan, sambil menyimpan cerita-cerita yang tak pernah sempat diceritakan.
 
-**Kreativitas tidak seharusnya dikunci di balik biaya mahal.**
+Saya ingin mengembalikan kuncinya ke tangan individu.
 
-Tanpa paywall. Tanpa langganan SaaS yang mencekik.
+Di sini, saya merancang pipeline video AI dan agent skill open source untuk **Claude Code, Codex, dan lainnya** — dibangun sepenuhnya secara terbuka, agar percikan rasa ingin tahu, selera, dan selembar naskah sederhana sudah cukup untuk menghidupkan sebuah dunia.
 
-Cukup skill AI siap pakai untuk Claude Code, Codex, dan agen favoritmu — biar siapa pun bisa mengubah ide mentah menjadi video faceless yang viral dalam hitungan menit.
+Masa depan bukan sesuatu yang kita tunggu, melainkan sesuatu yang kita bentuk bersama. Setiap minggu, gaya visual baru, eksperimen, dan alat kreator lahir di sini — dibangun bersama para pembuat karya dari seluruh penjuru dunia.
 
-Terima kasih banyak untuk semua yang sudah kasih star, kirim PR, dan ikut membangun bersama dari seluruh dunia. Ini baru permulaan.
+Jika kamu percaya kreativitas seharusnya hidup di ruang terbuka, klik **`Follow`** dan mari melangkah bersama di jalan ini.
 
 🩵 *So, just vibing with the CYCLE*
 

@@ -12,17 +12,17 @@
 
 </div>
 
-Dans le monde de l’IA, trop de gens enferment des workflows tout simples derrière des abonnements à 99 $/mois ou vendent des packs de prompts « secrets ».
+Pendant trente ans, Internet a donné une voix à chacun — tout en gardant les portes du studio fermées à clé.
 
-Moi, je construis exactement l’inverse :
+Chaque vague technologique illumine l’horizon, mais laisse trop de monde juste en marge de la lumière — à passer l’essentiel de sa vie à simplement joindre les deux bouts, avec en soi des histoires qui ne seront jamais racontées.
 
-**La créativité ne devrait jamais être verrouillée derrière un paywall.**
+Je veux rendre les clés à l’individu.
 
-Zéro paywall. Zéro taxe SaaS.
+Ici, je façonne des pipelines vidéo IA et des skills open source pour **Claude Code, Codex & plus** — entièrement construits à ciel ouvert, pour qu’une étincelle de curiosité, un peu de goût et un simple script suffisent à donner vie à un monde.
 
-Des skills IA prêts à l’emploi pour Claude Code, Codex et vos agents préférés — pour que n’importe qui puisse transformer une idée brute en vidéo faceless virale en quelques minutes.
+L’avenir ne s’attend pas : il se construit ensemble. Chaque semaine, de nouveaux styles visuels, des expériences et des outils prennent forme ici — co-créés avec des bâtisseurs aux quatre coins du globe.
 
-Un immense merci à toutes celles et ceux qui mettent des étoiles, ouvrent des PR et co-construisent ces outils aux quatre coins du monde. Ce n’est que le début.
+Si vous pensez que la créativité appartient au grand jour, cliquez sur **`Follow`** et faisons un bout de chemin ensemble.
 
 🩵 *So, just vibing with the CYCLE*
 

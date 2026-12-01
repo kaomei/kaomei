@@ -12,17 +12,17 @@
 
 </div>
 
-Tem gente demais no mundo de IA trancando workflows simples atrás de mensalidades de US$ 99/mês e vendendo pacotinhos de prompts "secretos".
+Por trinta anos, a internet deu voz a todo mundo — mas manteve o estúdio atrás de portas trancadas.
 
-Eu estou construindo o oposto disso:
+Cada nova onda de tecnologia ilumina o horizonte, mas deixa gente demais do lado de fora da luz — passando a maior parte da vida apenas tentando sobreviver, carregando histórias que nunca chegam a ser contadas.
 
-**Superpoderes criativos não deveriam ter portão fechado.**
+Eu quero devolver as chaves para o indivíduo.
 
-Sem paywall. Sem mensalidade absurda de SaaS.
+Aqui, eu crio pipelines de vídeo com IA e agent skills 100% open source para **Claude Code, Codex e outros agentes** — construídos de portas abertas, para que uma faísca de curiosidade, bom gosto e um simples roteiro em texto bastem para dar vida a um mundo inteiro.
 
-Skills de IA prontos para plugar no Claude Code, Codex e nos seus agentes favoritos — para qualquer pessoa transformar uma ideia bruta em um vídeo viral de canal dark em minutos.
+O futuro não é algo que a gente espera; é algo que construímos juntos. Toda semana, novos estilos visuais, experimentos e ferramentas ganham forma por aqui — feitos lado a lado com criadores de todos os cantos do planeta.
 
-Muito obrigada a todo mundo que dá estrela, manda PR e constrói junto comigo pelo mundo inteiro. A gente só está começando.
+Se você acredita que a criatividade pertence ao espaço aberto, clique em **`Follow`** e venha caminhar essa estrada com a gente.
 
 🩵 *So, just vibing with the CYCLE*
 

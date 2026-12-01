@@ -12,17 +12,17 @@
 
 </div>
 
-Yapay zekâ dünyasında çok fazla kişi basit iş akışlarını aylık 99 dolarlık ödeme duvarlarının arkasına kilitleyip “gizli” prompt paketleri satmakla meşgul.
+Otuz yıl boyunca internet herkese bir ses verdi — ama stüdyonun kapılarını kilitli tuttu.
 
-Ben tam tersini inşa ediyorum:
+Her teknoloji dalgası ufku aydınlatırken, çok fazla insanı o ışığın hemen dışında bırakıyor; hayatlarının büyük bölümünü yalnızca geçinmeye çalışarak geçiren, içlerinde hiç anlatılmamış hikâyeler taşıyan insanları.
 
-**Yaratıcılık ödeme duvarına hapsedilmemeli.**
+Ben anahtarları yeniden bireye teslim etmek istiyorum.
 
-Ödeme duvarı yok. Abartılı SaaS vergisi yok.
+Burada **Claude Code, Codex ve daha fazlası** için tamamen açık kaynaklı AI video üretim hatları ve ajan skill’leri tasarlıyorum — bir kıvılcım merak, biraz zevk ve sade bir metin senaryosunun bir dünyaya hayat vermeye yetmesi için.
 
-Claude Code, Codex ve sevdiğin AI ajanlarına tak-çalıştır şeklinde eklenen açık kaynak skill’ler geliştiriyorum — böylece herkes ham bir fikri dakikalar içinde viral bir faceless videoya dönüştürebilir.
+Gelecek beklenen bir şey değil, birlikte şekillendirdiğimiz bir şey. Her hafta dünyanın dört bir yanından üreticilerle birlikte yeni görsel stiller, deneyler ve araçlar burada hayat buluyor.
 
-Dünyanın dört bir yanından yıldız veren, PR gönderen ve bu araçları benimle birlikte büyüten herkese kocaman teşekkürler. Daha yeni başlıyoruz.
+Yaratıcılığın açık dünyaya ait olduğuna inanıyorsan **`Follow`** butonuna tıkla ve bu yolu birlikte yürüyelim.
 
 🩵 *So, just vibing with the CYCLE*
 
