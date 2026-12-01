@@ -38,7 +38,7 @@ Un skill de réalisateur vidéo IA autonome pour **Claude Code, Codex & plus** �
 - **20+ styles visuels viraux** : passez en un clin d’œil du trait minimaliste à l’homme des cavernes, au style Meme dynamique, au cartoon années 1930 (Rubber Hose), au pixel art rétro, au style Ghibli ou à la mythologie grecque.
 - **Double mode (Director + 100 % AutoPilot)** : affinez chaque rythme quand vous voulez garder la main, ou laissez AutoPilot produire de bout en bout.
 
-👉 **[Rejoindre 800+ créateurs sur Telegram →](https://telegram.me/stickmanskill)**
+👉 **[Rejoindre 1 000+ créateurs sur Telegram →](https://telegram.me/stickmanskill)**
 
 ---
 

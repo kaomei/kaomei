@@ -38,7 +38,7 @@ Claude Code, Codex 등 자주 쓰는 AI 에이전트에 바로 꽂아 쓰는 오
 - **20가지 이상의 바이럴 화풍**: 미니멀 라인 아트, 선사시대 동굴인, 다이내믹 밈, 1930년대 러버호스, 레트로 픽셀 극장, 지브리풍, 그리스 신화풍 등을 자유롭게 전환.
 - **듀얼 모드 (Director + 100% AutoPilot)**: 컷마다 디테일을 만지고 싶을 땐 Director 모드, 처음부터 끝까지 자동 양산하고 싶을 땐 AutoPilot 모드로 바로 뽑아냅니다.
 
-👉 **[800명+ 크리에이터 Telegram 커뮤니티 참여하기 →](https://telegram.me/stickmanskill)**
+👉 **[1,000명+ 크리에이터 Telegram 커뮤니티 참여하기 →](https://telegram.me/stickmanskill)**
 
 ---
 

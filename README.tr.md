@@ -38,7 +38,7 @@ Dünyanın dört bir yanından yıldız veren, PR gönderen ve bu araçları ben
 - **20+ Viral Görsel Stil**: Minimal Çizgi Sanatı, Tarih Öncesi Mağara İnsanı, Dinamik Meme, 1930’lar Rubber Hose, Retro Piksel Tiyatrosu, Ghibli, Yunan Mitolojisi ve daha fazlası arasında tek tıkla geçiş yap.
 - **Çift Mod (Director + %100 AutoPilot)**: Her sahneye ince ayar çekmek istediğinde Director, baştan sona otomatik üretim istediğinde AutoPilot modunu kullan.
 
-👉 **[800+ içerik üreticisinin yer aldığı Telegram topluluğuna katıl →](https://telegram.me/stickmanskill)**
+👉 **[1.000+ içerik üreticisinin yer aldığı Telegram topluluğuna katıl →](https://telegram.me/stickmanskill)**
 
 ---
 

@@ -38,7 +38,7 @@ Claude Code や Codex など普段使いの AI エージェントにそのまま
 - **20種類以上のバズ画風**：ミニマル線画、先史時代の洞窟人、ダイナミック Meme、1930年代ラバーホース、レトロピクセル劇場、ジブリ風、ギリシャ神話風などを自在に切り替え。
 - **デュアルモード（Director ＋ 100% AutoPilot）**：細かく演出を詰めたいときは Director、丸投げで量産したいときは AutoPilot で完結。
 
-👉 **[800人以上が参加する Telegram コミュニティへ →](https://telegram.me/stickmanskill)**
+👉 **[1,000人以上が参加する Telegram コミュニティへ →](https://telegram.me/stickmanskill)**
 
 ---
 

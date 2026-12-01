@@ -38,7 +38,7 @@ Skill sutradara video AI otonom untuk **Claude Code, Codex, dan lainnya** — di
 - **20+ Gaya Visual Viral**: Ganti gaya dengan mulus mulai dari Seni Garis Minimalis, Manusia Gua Prasejarah, Meme Dinamis, Kartun Rubber Hose 1930-an, Teater Piksel Retro, Ghibli, Mitologi Yunani, dan banyak lagi.
 - **Mode Ganda (Director + 100% AutoPilot)**: Atur detail tiap adegan saat ingin kontrol penuh, atau biarkan AutoPilot memproduksi dari awal sampai akhir.
 
-👉 **[Gabung dengan 800+ kreator di Telegram →](https://telegram.me/stickmanskill)**
+👉 **[Gabung dengan 1.000+ kreator di Telegram →](https://telegram.me/stickmanskill)**
 
 ---
 

@@ -38,7 +38,7 @@ An autonomous AI video director skill for **Claude Code, Codex & more** — engi
 - **20+ Viral Visual Styles**: Switch effortlessly between Minimal Line Art, Prehistoric Caveman, Dynamic Meme, 1930s Rubber Hose, Retro Pixel Theater, Ghibli, Greek Mythology & more.
 - **Dual Mode (Director + 100% AutoPilot)**: Fine-tune every beat when you want control, or let AutoPilot ship end-to-end.
 
-👉 **[Join 800+ creators on Telegram →](https://telegram.me/stickmanskill)**
+👉 **[Join 1,000+ creators on Telegram →](https://telegram.me/stickmanskill)**
 
 ---
 

@@ -38,7 +38,7 @@ Um diretor de vídeo autônomo com IA para **Claude Code, Codex e outros agentes
 - **20+ estilos visuais virais**: alterne com facilidade entre Traço Minimalista, Homem das Cavernas, Meme Dinâmico, Rubber Hose anos 1930, Teatro Pixel Retrô, estilo Ghibli, Mitologia Grega e muito mais.
 - **Modo Duplo (Director + 100% AutoPilot)**: ajuste cada batida quando quiser controle total, ou deixe o AutoPilot entregar o vídeo pronto de ponta a ponta.
 
-👉 **[Entre na comunidade de 800+ criadores no Telegram →](https://telegram.me/stickmanskill)**
+👉 **[Entre na comunidade de 1.000+ criadores no Telegram →](https://telegram.me/stickmanskill)**
 
 ---
 
