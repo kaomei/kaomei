@@ -28,7 +28,7 @@
 
 ### 🎬 旗舰项目：[Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md)
 
-**⭐ GitHub 10,000+ Stars · 1,400+ Forks · 20+ 种画风 · 100% 免费开源（MIT）**
+**⭐ GitHub 10,000+ Stars · 1,600+ Forks · 20+ 种画风 · 100% 免费开源（MIT）**
 
 适配 **Claude Code、Codex 等主流 AI Agent** 的全自动火柴人视频导演 Skill——专为高完播的不露脸 YouTube、Shorts 与 TikTok 频道打造。
 

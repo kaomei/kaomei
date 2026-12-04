@@ -30,7 +30,7 @@
 
 ### 🎬 フラッグシップ：[Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.ja.md)
 
-**⭐ GitHub 10,000+ Stars · 1,400+ Forks · 20種類以上の画風 · 完全無料（MIT）**
+**⭐ GitHub 10,000+ Stars · 1,600+ Forks · 20種類以上の画風 · 完全無料（MIT）**
 
 **Claude Code や Codex など**で動く自律型 AI 動画ディレクタースキル。高維持率を狙える顔出しなし YouTube・Shorts・TikTok チャンネル向けにゼロから設計しています。
 

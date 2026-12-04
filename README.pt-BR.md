@@ -30,7 +30,7 @@ Se você acredita que a criatividade pertence ao espaço aberto, clique em **`Fo
 
 ### 🎬 Projeto Principal: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.pt-BR.md)
 
-**⭐ 10.000+ Stars no GitHub · 1.400+ Forks · 20+ estilos visuais · 100% grátis (MIT)**
+**⭐ 10.000+ Stars no GitHub · 1.600+ Forks · 20+ estilos visuais · 100% grátis (MIT)**
 
 Um diretor de vídeo autônomo com IA para **Claude Code, Codex e outros agentes** — feito sob medida para canais dark de alta retenção no YouTube, Shorts e TikTok.
 

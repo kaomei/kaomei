@@ -30,7 +30,7 @@
 
 ### 🎬 대표 플래그십: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md)
 
-**⭐ GitHub 10,000+ Stars · 1,400+ Forks · 20+ 비주얼 스타일 · 100% 무료 오픈소스 (MIT)**
+**⭐ GitHub 10,000+ Stars · 1,600+ Forks · 20+ 비주얼 스타일 · 100% 무료 오픈소스 (MIT)**
 
 **Claude Code, Codex 등**을 위한 자율형 AI 영상 디렉터 스킬 — 높은 시청 지속 시간을 뽑아내는 얼굴 없는 유튜브·쇼츠·틱톡 채널에 맞춰 처음부터 설계했습니다.
 
