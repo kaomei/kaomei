@@ -30,7 +30,7 @@ Yaratıcılığın açık dünyaya ait olduğuna inanıyorsan **`Follow`** buton
 
 ### 🎬 Amiral Gemisi: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.tr.md)
 
-**⭐ GitHub’da 9.000+ Yıldız · 1.400+ Fork · 20+ Görsel Stil · %100 Ücretsiz (MIT)**
+**⭐ GitHub’da 10.000+ Yıldız · 1.400+ Fork · 20+ Görsel Stil · %100 Ücretsiz (MIT)**
 
 **Claude Code, Codex ve daha fazlası** için geliştirilen otonom AI video yönetmeni skill’i — yüksek izlenme süresine sahip faceless YouTube, Shorts ve TikTok kanalları için sıfırdan tasarlandı.
 

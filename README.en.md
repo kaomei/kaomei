@@ -30,7 +30,7 @@ If you believe creativity belongs in the open, hit **`Follow`** and walk this ro
 
 ### 🎬 Flagship Project: [Stickman Video Director](https://github.com/kaomei/stickman-video-director)
 
-**⭐ 9,000+ Stars on GitHub · 1,400+ Forks · 20+ Visual Styles · 100% Free (MIT)**
+**⭐ 10,000+ Stars on GitHub · 1,400+ Forks · 20+ Visual Styles · 100% Free (MIT)**
 
 An autonomous AI video director skill for **Claude Code, Codex & more** — engineered from day one to run high-retention Faceless YouTube, Shorts & TikTok channels.
 

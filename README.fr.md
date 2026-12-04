@@ -30,7 +30,7 @@ Si vous pensez que la créativité appartient au grand jour, cliquez sur **`Foll
 
 ### 🎬 Projet phare : [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.fr.md)
 
-**⭐ 9 000+ Stars sur GitHub · 1 400+ Forks · 20+ styles visuels · 100 % gratuit (MIT)**
+**⭐ 10 000+ Stars sur GitHub · 1 400+ Forks · 20+ styles visuels · 100 % gratuit (MIT)**
 
 Un skill de réalisateur vidéo IA autonome pour **Claude Code, Codex & plus** — conçu dès le départ pour faire décoller des chaînes YouTube, Shorts et TikTok sans jamais montrer son visage.
 

@@ -30,7 +30,7 @@ Jika kamu percaya kreativitas seharusnya hidup di ruang terbuka, klik **`Follow`
 
 ### 🎬 Proyek Unggulan: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.id.md)
 
-**⭐ 9.000+ Stars di GitHub · 1.400+ Forks · 20+ Gaya Visual · 100% Gratis (MIT)**
+**⭐ 10.000+ Stars di GitHub · 1.400+ Forks · 20+ Gaya Visual · 100% Gratis (MIT)**
 
 Skill sutradara video AI otonom untuk **Claude Code, Codex, dan lainnya** — dirancang sejak awal untuk menjalankan channel YouTube, Shorts, dan TikTok faceless dengan retensi tinggi.
 
