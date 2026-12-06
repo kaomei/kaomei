@@ -1,10 +1,10 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [**🇰🇷 한국어**](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
+[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [**🇰🇷 한국어**](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 안녕하세요, Crazy Mei입니다 🩵
 
-<p><b>얼굴 없는(Faceless) 크리에이터를 위한 오픈소스 AI 영상 스킬 &amp; 제작 파이프라인</b></p>
+<p><b>얼굴 없는 크리에이터와 빌더를 위한 오픈소스 '듀얼 엔진' AI 영상 스튜디오</b></p>
 
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CrazyKaomei)
 [![X/Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CrazyKaomei)
@@ -18,7 +18,7 @@
 
 저는 그 열쇠를 다시 개인의 손에 돌려주고 싶습니다.
 
-이곳에서는 **Claude Code, Codex 등**을 위한 오픈소스 AI 영상 파이프라인과 에이전트 스킬을 모두 열린 공간에서 만들고 있습니다. 작은 호기심과 취향, 그리고 한 편의 대본만으로도 하나의 세계에 생명을 불어넣을 수 있도록.
+이곳에서는 **Claude Code, Codex, Antigravity 등**을 위한 오픈소스 AI 영상 파이프라인과 에이전트 스킬을 모두 열린 공간에서 만들고 있습니다. 작은 호기심과 취향, 그리고 한 편의 대본만으로도 하나의 세계에 생명을 불어넣을 수 있도록.
 
 미래는 기다리는 것이 아니라 함께 빚어가는 것입니다. 매주 새로운 화풍과 실험, 크리에이터를 위한 도구들이 전 세계 메이커들과의 협업을 통해 이곳에서 태어납니다.
 
@@ -28,35 +28,63 @@
 
 ---
 
-### 🎬 대표 플래그십: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md)
+### 🎬 듀얼 엔진 플래그십 비디오 시스템
 
-**⭐ GitHub 10,000+ Stars · 1,600+ Forks · 20+ 비주얼 스타일 · 100% 무료 오픈소스 (MIT)**
+> 얼굴 없는 영상 제작의 두 축인 **'2D 캐릭터 스토리텔링'**과 **'3D 순수 코드 모션 월드'**를 완벽히 커버하는 두 개의 오픈소스 엔진입니다.
 
-**Claude Code, Codex 등**을 위한 자율형 AI 영상 디렉터 스킬 — 높은 시청 지속 시간을 뽑아내는 얼굴 없는 유튜브·쇼츠·틱톡 채널에 맞춰 처음부터 설계했습니다.
+#### 1️⃣ 2D 캐릭터 & 내러티브 엔진: [Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md)
 
-- **대본 → 완성 영상 한 번에**: 스토리보드, 스틱맨 동작 연출, 표정 변화, 내레이션, 자막, 효과음(SFX)까지 자동 처리.
-- **20가지 이상의 바이럴 화풍**: 미니멀 라인 아트, 선사시대 동굴인, 다이내믹 밈, 1930년대 러버호스, 레트로 픽셀 극장, 지브리풍, 그리스 신화풍 등을 자유롭게 전환.
-- **듀얼 모드 (Director + 100% AutoPilot)**: 컷마다 디테일을 만지고 싶을 땐 Director 모드, 처음부터 끝까지 자동 양산하고 싶을 땐 AutoPilot 모드로 바로 뽑아냅니다.
+**⭐ GitHub 10,100+ Stars · 1,700+ Forks · 20+ 비주얼 스타일 · 100% 무료 오픈소스 (MIT)**
 
-👉 **[1,000명+ 크리에이터 Telegram 커뮤니티 참여하기 →](https://telegram.me/stickmanskill)**
+**Claude Code, Codex, Antigravity 등**을 위한 자율형 2D 캐릭터 영상 디렉터 스킬 — 스토리, 심리, 역사, 리뷰 채널에 최적화되어 있습니다.
+
+- **대본 → 완성 영상 한 번에**: 스토리보드, 스틱맨 연기, 표정, 내레이션, 자막, 효과음(SFX) 자동 처리.
+- **20가지 이상의 바이럴 화풍**: 미니멀 라인 아트, 선사시대 동굴인, 다이내믹 밈, 1930년대 러버호스, 레트로 픽셀, 지브리풍, 그리스 신화풍 등.
+- **듀얼 모드 (Director + 100% AutoPilot)**: 세밀한 연출은 Director 모드, 전자동 양산은 AutoPilot 모드로 즉시 완성.
+
+#### 2️⃣ 3D 피지컬 월드, 데이터 & 런칭 엔진: [Explainer Video](https://github.com/kaomei/explainer-video/blob/main/README.ko.md)
+
+**🆕 v4.0 공개 · 100가지 순수 코드 스타일 · Three.js / WebGL / Canvas · 이미지/비디오 API 비용 `$0` (MIT)**
+
+오직 코드로 렌더링되는 결정론적 3D 월드 & 모션 그래픽 스튜디오 — 심층 취재 다큐멘터리, 비즈니스 분석, 프로덕트 런칭 영상에 특화되어 있습니다.
+
+- **100가지 3D & 에디토리얼 월드 (`$0` API 비용)**: 백만 vs 십억 달러 3D 초고층 타워, 3D 사건 단면도, 수익 빙산, 스포트라이트 맵 등 텍스트 깨짐 제로.
+- **명령어 한 줄로 Repo → 3D 런칭 영상**: `npx github:kaomei/explainer-video owner/repo`로 어떤 저장소든 1080p 3D MacBook 영상으로 변환.
+- **네이티브 `16:9` & `9:16` + 자동 QA**: 100개 템플릿 모두 헤드리스 `readcheck` 레이아웃 검증 통과.
+
+👉 **[60fps 라이브 스튜디오에서 100가지 스타일 체험하기 →](https://kaomei.github.io/explainer-video/?lang=ko)** · **[1,000명+ 크리에이터 Telegram 커뮤니티 참여하기 →](https://telegram.me/stickmanskill)**
 
 ---
 
-### 🎨 비주얼 스타일 갤러리
+### 🎨 듀얼 엔진 비주얼 쇼케이스
 
 <table width="100%">
 <tr>
-<th width="50%" align="center">미니멀 라인 아트</th>
-<th width="50%" align="center">선사시대 동굴인</th>
+<th width="50%" align="center">2D · 미니멀 라인 아트</th>
+<th width="50%" align="center">2D · 선사시대 동굴인</th>
 </tr>
 <tr>
 <td width="50%" align="center">
-<a href="https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" width="400" alt="미니멀 라인 아트"></a><br>
+<a href="https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" width="400" alt="2D · 미니멀 라인 아트"></a><br>
 <em>깔끔하고 임팩트 있는 Casually Explained 감성.</em>
 </td>
 <td width="50%" align="center">
-<a href="https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-demo.gif" width="400" alt="선사시대 동굴인"></a><br>
+<a href="https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-demo.gif" width="400" alt="2D · 선사시대 동굴인"></a><br>
 <em>고대 썰과 블랙 코미디가 어우러진 바이럴 스토리텔링.</em>
+</td>
+</tr>
+<tr>
+<th width="50%" align="center">3D · 1.3km 자산 스케일 타워</th>
+<th width="50%" align="center">3D · 사막 도미노 체인</th>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://kaomei.github.io/explainer-video/?lang=ko"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="400" alt="3D · 1.3km 자산 스케일 타워"></a><br>
+<em>ACESFilmic 자연광과 구름을 뚫고 솟는 3D 카메라 ($0 API).</em>
+</td>
+<td width="50%" align="center">
+<a href="https://kaomei.github.io/explainer-video/?lang=ko"><img src="https://kaomei.github.io/explainer-video/cards/domino-chain-3d.webp" width="400" alt="3D · 사막 도미노 체인"></a><br>
+<em>순수 Three.js 코드로 구현한 리얼 물리 연쇄 반응.</em>
 </td>
 </tr>
 </table>
@@ -76,14 +104,14 @@
 
 ---
 
-### 🔮 현재 공개됨 & 다음 업데이트
+### 🔮 듀얼 시스템 로드맵: 현재 공개됨 & 다음 계획
 
-매주 새로운 크리에이터용 오픈소스 스킬과 화풍을 공개하고 있습니다. 왼쪽 상단의 **`Follow`**를 눌러 다음 드롭을 놓치지 마세요:
+매주 새로운 크리에이터용 오픈소스 스킬과 비주얼 월드를 공개합니다. 왼쪽 상단의 **`Follow`**를 눌러 다음 드롭을 놓치지 마세요:
 
-- [x] **Stickman Video: Director & AutoPilot 듀얼 모드** *(공개됨 · 20+ 비주얼 스타일)*
-- [x] **신규 화풍 업데이트** *(공개됨 · 다이내믹 밈, 1930년대 러버호스, 레트로 픽셀 극장, 지브리풍, 그리스 신화풍)*
-- [ ] **더 많은 얼굴 없는 바이럴 니치 장르** *(실험실 개발 중 · 신규 코드 기반 애니메이션 스타일)*
-- [ ] **원클릭 쇼츠 자동 퍼블리셔** *(실험 중 · YouTube & TikTok 자동 내보내기)*
+- [x] **Engine 01 · Stickman Video Director (10,100+ ⭐)** *(공개됨 · 20+ 2D 캐릭터 화풍, Director & AutoPilot 듀얼 모드)*
+- [x] **Engine 02 · Explainer Video v4.0** *(공개됨 · 100가지 순수 코드 3D & 모션 그래픽 월드, `$0` API 비용 + `npx` 리포지토리 영상화)*
+- [ ] **듀얼 엔진 하이브리드 다큐멘터리 디렉터** *(실험실 개발 중 · 2D 캐릭터 연기와 3D 데이터·맵 챕터를 한 편의 10~20분 유튜브 영상으로 결합)*
+- [ ] **노터미널 웹 스튜디오 & 원클릭 퍼블리셔** *(실험 중 · 브라우저 타임라인 편집 + YouTube & TikTok 자동 패키징)*
 
 ---
 

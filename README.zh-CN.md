@@ -1,10 +1,10 @@
 <div align="center">
 
-[🇺🇸 EN](README.en.md) · [**🇨🇳 简中**](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
+[🇺🇸 EN](README.en.md) · [**🇨🇳 简中**](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
 
 # 嗨，我是 Crazy Mei 🩵
 
-<p><b>为不露脸创作者打造开源 AI 视频工具与制作流程</b></p>
+<p><b>为不露脸创作者与独立开发者打造开源「双引擎」AI 视频工作室</b></p>
 
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CrazyKaomei)
 [![X/Twitter](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CrazyKaomei)
@@ -26,35 +26,63 @@
 
 ---
 
-### 🎬 旗舰项目：[Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md)
+### 🎬 双引擎旗舰视频系统（2D 角色叙事 × 3D 纯代码动态视界）
 
-**⭐ GitHub 10,000+ Stars · 1,600+ Forks · 20+ 种画风 · 100% 免费开源（MIT）**
+> 两套互补的开源旗舰引擎，完整拼齐不露脸视频创作的两大核心版图——**「有人格张力的 2D 故事演绎」**与**「零 API 成本的 3D 纯代码视觉奇观」**。
 
-适配 **Claude Code、Codex 等主流 AI Agent** 的全自动火柴人视频导演 Skill——专为高完播的不露脸 YouTube、Shorts 与 TikTok 频道打造。
+#### 1️⃣ 角色与故事叙事引擎：[Stickman Video Director](https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md)
 
-- **脚本直出成片**：自动搞定分镜、火柴人动作编排、表情节奏、配音、字幕与音效。
-- **20+ 爆款视觉画风**：极简线稿、史前穴居人、动感 Meme、1930s 橡皮管、复古像素剧场、吉卜力、希腊神话等画风一键切换。
-- **双模式（导演模式 + 100% 全自动模式）**：想细调每一帧节奏就进导演模式，想省心直接跑全自动端到端出片。
+**⭐ GitHub 10,100+ Stars · 1,700+ Forks · 20+ 种画风 · 100% 免费开源（MIT）**
 
-👉 **[加入 1,000+ 人的 Telegram 创作者社区 →](https://telegram.me/stickmanskill)**
+适配 **Claude Code、Codex、Antigravity 等主流编程 Agent** 的全自动 2D 角色视频导演 Skill——专为故事、心理认知、历史科普与吐槽解说频道打造。
+
+- **脚本直出成片**：自动完成分镜、火柴人肢体表演、表情切换、配音、字幕与三层拟音混音。
+- **20+ 爆款视觉画风**：极简线稿、史前穴居人、动感 Meme、1930s 橡皮管、复古像素剧场、吉卜力、希腊神话等一键切换。
+- **导演模式 + 100% 全自动双模式**：既可逐拍精调分镜节奏，也可全自动端到端批量出片。
+
+#### 2️⃣ 三维奇观、商业调查与产品发布引擎：[Explainer Video](https://github.com/kaomei/explainer-video/blob/main/README.zh-CN.md)
+
+**🆕 v4.0 全新上线 · 100 款纯代码模板 · Three.js / WebGL / Canvas · `$0` 生图/生视频 API 账单（MIT）**
+
+完全由代码书写的确定性三维物理世界与动态图表工作室——专为深度大案调查、商业数据拆解与独立开发者产品发布大片打造。
+
+- **100 座纯代码三维与社论世界（`$0` API 成本）**：百万 vs 十亿穿云高塔、Fern 风三维案件剖面、水下暴利冰山、聚光灯地缘地图与撕纸转场——文字 100% 锐利零乱码。
+- **一行命令把 GitHub 仓库变成 3D 发布片**：运行 `npx github:kaomei/explainer-video owner/repo` 直接导出 1080p 钛金属笔记本或 3D 天际线大片（`-14 LUFS`）。
+- **原生 `16:9` & `9:16` + 自动化质检**：全部 100 套模板均通过无头浏览器 `readcheck` 防遮挡与安全区检测。
+
+👉 **[打开 60fps 在线审片室体验 100 款风格 →](https://kaomei.github.io/explainer-video/?lang=zh-CN)** · **[加入 1,000+ 人的 Telegram 创作者社区 →](https://telegram.me/stickmanskill)**
 
 ---
 
-### 🎨 画风展示
+### 🎨 双引擎视觉样片墙
 
 <table width="100%">
 <tr>
-<th width="50%" align="center">极简线稿风</th>
-<th width="50%" align="center">史前穴居人</th>
+<th width="50%" align="center">2D 叙事 · 极简线稿风</th>
+<th width="50%" align="center">2D 叙事 · 史前穴居人</th>
 </tr>
 <tr>
 <td width="50%" align="center">
-<a href="https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" width="400" alt="极简线稿风"></a><br>
-<em>干净、利落，Casually Explained 质感。</em>
+<a href="https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md#b1"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@fa0a68d1ccf9fd057230abab2af832f768debe86/assets/readme/previews/b1-minimal-handdrawn.gif" width="400" alt="2D 叙事 · 极简线稿风"></a><br>
+<em>干净利落，Casually Explained 冷幽默质感。</em>
 </td>
 <td width="50%" align="center">
-<a href="https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-demo.gif" width="400" alt="史前穴居人"></a><br>
-<em>爆款故事感，史前奇闻与冷幽默。</em>
+<a href="https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md#a3"><img src="https://cdn.jsdelivr.net/gh/kaomei/stickman-video-director@2697fac5e0466f44098148a52c9648697521b3d6/assets/readme/previews/style-3-demo.gif" width="400" alt="2D 叙事 · 史前穴居人"></a><br>
+<em>高完播故事感，史前奇闻与反转叙事。</em>
+</td>
+</tr>
+<tr>
+<th width="50%" align="center">3D 奇观 · 百万 vs 十亿穿云高塔</th>
+<th width="50%" align="center">3D 奇观 · 沙漠千米巨石骨牌</th>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/wealth-scale-skyscraper.webp" width="400" alt="3D 奇观 · 百万 vs 十亿穿云高塔"></a><br>
+<em>ACESFilmic 白昼物理光影与直冲云霄运镜（$0 API）。</em>
+</td>
+<td width="50%" align="center">
+<a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><img src="https://kaomei.github.io/explainer-video/cards/domino-chain-3d.webp" width="400" alt="3D 奇观 · 沙漠千米巨石骨牌"></a><br>
+<em>纯 Three.js 代码驱动的刚体连锁物理奇观。</em>
 </td>
 </tr>
 </table>
@@ -74,14 +102,14 @@
 
 ---
 
-### 🔮 已上线 & 即将解锁
+### 🔮 双系统演进规划：已上线 & 即将解锁
 
-我每周都在持续开源新的创作者 Skill 和视觉画风，点左上角 **`Follow`** 第一时间蹲更新：
+我每周都在持续开源新的创作者 Skill 与视觉世界，点左上角 **`Follow`** 第一时间蹲更新：
 
-- [x] **火柴人视频：导演模式 & 全自动双模式** *（已上线 · 20+ 种视觉画风）*
-- [x] **新画风连发** *（已上线 · 动感 Meme、1930s 橡皮管、复古像素剧场、吉卜力、希腊神话）*
-- [ ] **更多不露脸爆款赛道** *（实验中 · 全新纯代码驱动动画画风）*
-- [ ] **一键发布不露脸短视频** *（实验中 · 自动导出至 YouTube 与 TikTok）*
+- [x] **第一引擎 · Stickman Video Director（10,100+ ⭐）** *（已上线 · 20+ 种 2D 角色画风、导演/全自动双模式与跨平台骨骼引擎）*
+- [x] **第二引擎 · Explainer Video v4.0** *（已上线 · 100 款纯代码 3D 物理奇观与动效解说模板、`$0` API 账单 + `npx` 仓库转大片）*
+- [ ] **双引擎合流 · 中长视频联合导演系统** *（实验室研发中 · 在同一部 10～20 分钟深度视频里无缝串联 2D 角色演绎与 3D 数据/地图/案件还原章节）*
+- [ ] **零终端可视化工作台 & 多平台一键宣发** *（实验特性 · 浏览器时间线微调 + 自动打包适配 YouTube、B站、Shorts 与 TikTok）*
 
 ---
 
