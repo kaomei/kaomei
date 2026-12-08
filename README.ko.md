@@ -44,7 +44,7 @@
     • <b>20가지 이상의 바이럴 2D 화풍</b><br/>
     • <b>Director 연출 + 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>1,000명+ 스틱맨 Telegram 커뮤니티 →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>1,500명+ 스틱맨 Telegram 커뮤니티 →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">

@@ -44,7 +44,7 @@ Jika kamu percaya kreativitas seharusnya hidup di ruang terbuka, klik **`Follow`
     • <b>20+ Gaya Karakter 2D Viral</b><br/>
     • <b>Kontrol Director + 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Gabung 1.000+ Kreator di Telegram →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Gabung 1.500+ Kreator di Telegram →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">

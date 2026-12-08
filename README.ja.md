@@ -44,7 +44,7 @@
     • <b>20種類以上のバズ 2D キャラ画風</b><br/>
     • <b>Director 演出 ＋ 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>1,000人+ の Telegram コミュニティへ →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>1,500人+ の Telegram コミュニティへ →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">

@@ -44,7 +44,7 @@ Si vous pensez que la créativité appartient au grand jour, cliquez sur **`Foll
     • <b>20+ styles de personnages 2D viraux</b><br/>
     • <b>Mode Director + 100 % AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Rejoindre 1 000+ créateurs sur Telegram →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Rejoindre 1 500+ créateurs sur Telegram →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">

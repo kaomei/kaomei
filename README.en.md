@@ -44,7 +44,7 @@ If you believe creativity belongs in the open, hit **`Follow`** and walk this ro
     • <b>20+ Viral 2D Character Styles</b><br/>
     • <b>Director Control + 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Join 1,000+ Creators on Telegram →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Join 1,500+ Creators on Telegram →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">

@@ -44,7 +44,7 @@ Si crees que la creatividad pertenece al espacio abierto, pulsa **`Follow`** y r
     • <b>20+ estilos virales de personajes 2D</b><br/>
     • <b>Control Director + 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Unirse a 1,000+ creadores en Telegram →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Unirse a 1,500+ creadores en Telegram →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">

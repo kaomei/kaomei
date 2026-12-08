@@ -42,7 +42,7 @@
     • <b>20+ 款高传播爆款角色画风</b><br/>
     • <b>导演精调 + 100% 全自动双模式</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>加入 1,000+ 人火柴人 Telegram 社区 →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>加入 1,500+ 人火柴人 Telegram 社区 →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">

@@ -44,7 +44,7 @@ Yaratıcılığın açık dünyaya ait olduğuna inanıyorsan **`Follow`** buton
     • <b>20+ Viral 2D Karakter Stili</b><br/>
     • <b>Director Kontrolü + %100 AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>1.000+ Üreticili Telegram Grubuna Katıl →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>1.500+ Üreticili Telegram Grubuna Katıl →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">
