@@ -44,18 +44,18 @@ Se você acredita que a criatividade pertence ao espaço aberto, clique em **`Fo
     • <b>20+ estilos 2D virais de personagens</b><br/>
     • <b>Controle Director + 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Entrar com 1.500+ criadores no Telegram →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Entrar com 2.000+ criadores no Telegram →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.pt-BR.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
-  <p><b>Mundos 3D e lançamentos escritos em código.</b><br/>Para investigações e SaaS — zero erros de IA.</p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.pt-BR.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><b>100+ estilos virais do YouTube e 3D, escritos em código.</b><br/>Vídeos explicativos e lançamentos 1080p — US$ 0 em API de IA.</p>
   <p>
-    • <b>100 mundos 3D puro código (US$ 0 API)</b><br/>
-    • <b>1 comando Repo → Vídeo 3D</b><br/>
-    • <b>QA nativo de precisão 16:9 e 9:16</b>
+    • <b>100+ estilos de grandes canais do YouTube (US$ 0 API)</b><br/>
+    • <b>1 prompt ou Repo → MP4 1080p</b><br/>
+    • <b>16:9 e 9:16 nativos · Zero falhas de IA</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=pt-BR"><b>Explorar 100 estilos ao vivo em 60fps →</b></a></p>
+  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=pt-BR"><b>Explorar 100+ estilos ao vivo →</b></a></p>
   <div></div>
 </td>
 </tr>

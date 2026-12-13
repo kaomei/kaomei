@@ -44,18 +44,18 @@
     • <b>20種類以上のバズ 2D キャラ画風</b><br/>
     • <b>Director 演出 ＋ 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>1,500人+ の Telegram コミュニティへ →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>2,000人+ の Telegram コミュニティへ →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.ja.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
-  <p><b>コードで描く 3D ワールド＆ローンチ映像。</b><br/>調査報道や製品発表向け、AI 文字化けゼロ。</p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.ja.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><b>100+ の人気 YouTube &amp; 3D 画風をコードで再現。</b><br/>1080p 解説動画・製品発表フィルムを API 費用 $0 で。</p>
   <p>
-    • <b>純コード 3D 100スタイル（API $0）</b><br/>
-    • <b>1コマンドで Repo → 3D 紹介動画</b><br/>
-    • <b>16:9 &amp; 9:16 ネイティブ自動 QA</b>
+    • <b>100+ 人気 YouTube チャンネル画風（API $0）</b><br/>
+    • <b>1プロンプト／Repo → 1080p MP4</b><br/>
+    • <b>16:9 &amp; 9:16 ネイティブ対応・文字化けゼロ</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=ja"><b>60fps ライブスタジオで全100種を見る →</b></a></p>
+  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=ja"><b>100+ スタイルをライブプレビュー →</b></a></p>
   <div></div>
 </td>
 </tr>

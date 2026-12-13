@@ -44,18 +44,18 @@ Yaratıcılığın açık dünyaya ait olduğuna inanıyorsan **`Follow`** buton
     • <b>20+ Viral 2D Karakter Stili</b><br/>
     • <b>Director Kontrolü + %100 AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>1.500+ Üreticili Telegram Grubuna Katıl →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>2.000+ Üreticili Telegram Grubuna Katıl →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.tr.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
-  <p><b>Kodla yazılmış 3D dünyalar ve lansmanlar.</b><br/>Araştırma ve SaaS için — sıfır bozuk AI yazısı.</p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.tr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><b>Kodla yazılmış 100+ viral YouTube ve 3D stili.</b><br/>1080p anlatım ve lansman videoları — $0 yapay zeka video maliyeti.</p>
   <p>
-    • <b>100 Saf Kodlu 3D Dünya ($0 API)</b><br/>
-    • <b>Tek Komutla Repo → 3D Film</b><br/>
-    • <b>Yerel 16:9 &amp; 9:16 Otomatik QA</b>
+    • <b>100+ Popüler YouTube Kanalı Stili ($0 API)</b><br/>
+    • <b>Tek Komut veya Repo → 1080p MP4</b><br/>
+    • <b>Yerel 16:9 &amp; 9:16 · Sıfır Bozuk AI Yazısı</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=tr"><b>60fps Canlı Stüdyoda 100 Stili Gör →</b></a></p>
+  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=tr"><b>100+ Stili Canlı İncele →</b></a></p>
   <div></div>
 </td>
 </tr>

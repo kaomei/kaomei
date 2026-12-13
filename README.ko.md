@@ -44,18 +44,18 @@
     • <b>20가지 이상의 바이럴 2D 화풍</b><br/>
     • <b>Director 연출 + 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>1,500명+ 스틱맨 Telegram 커뮤니티 →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>2,000명+ 스틱맨 Telegram 커뮤니티 →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.ko.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
-  <p><b>오직 코드로 구현한 3D 월드 &amp; 런칭 필름.</b><br/>심층 취재·런칭 특화, AI 텍스트 깨짐 제로.</p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.ko.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><b>100+ 인기 YouTube &amp; 3D 화풍, 오직 코드로 구현.</b><br/>1080p 해설 및 런칭 영상 — AI 영상 API 비용 $0.</p>
   <p>
-    • <b>100가지 순수 코드 3D 월드 ($0 API)</b><br/>
-    • <b>명령어 한 줄 Repo → 3D 런칭 영상</b><br/>
-    • <b>16:9 &amp; 9:16 네이티브 정밀 QA</b>
+    • <b>100+ 인기 YouTube 채널 스타일 ($0 API)</b><br/>
+    • <b>프롬프트 한 줄·Repo → 1080p MP4</b><br/>
+    • <b>16:9 &amp; 9:16 네이티브 · 텍스트 깨짐 제로</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=ko"><b>60fps 라이브 스튜디오에서 100종 체험 →</b></a></p>
+  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=ko"><b>100+ 스타일 라이브 미리보기 →</b></a></p>
   <div></div>
 </td>
 </tr>

@@ -44,18 +44,18 @@ Jika kamu percaya kreativitas seharusnya hidup di ruang terbuka, klik **`Follow`
     • <b>20+ Gaya Karakter 2D Viral</b><br/>
     • <b>Kontrol Director + 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Gabung 1.500+ Kreator di Telegram →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Gabung 2.000+ Kreator di Telegram →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.id.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
-  <p><b>Dunia 3D &amp; film rilis produk berbasis kode.</b><br/>Untuk investigasi &amp; rilis — tanpa teks rusak.</p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.id.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><b>100+ gaya YouTube &amp; 3D viral, ditulis dengan kode.</b><br/>Video explainer &amp; rilis produk 1080p — biaya API video AI $0.</p>
   <p>
-    • <b>100 Dunia 3D Kode Murni (API $0)</b><br/>
-    • <b>1 Perintah Repo → Film 3D</b><br/>
-    • <b>QA Presisi Asli 16:9 &amp; 9:16</b>
+    • <b>100+ Gaya Channel YouTube Populer (API $0)</b><br/>
+    • <b>1 Prompt atau Repo → MP4 1080p</b><br/>
+    • <b>16:9 &amp; 9:16 Asli · Tanpa Teks AI Rusak</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=id"><b>Jelajahi 100 Gaya Langsung 60fps →</b></a></p>
+  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=id"><b>Lihat 100+ Gaya Secara Langsung →</b></a></p>
   <div></div>
 </td>
 </tr>

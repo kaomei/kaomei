@@ -44,18 +44,18 @@ If you believe creativity belongs in the open, hit **`Follow`** and walk this ro
     • <b>20+ Viral 2D Character Styles</b><br/>
     • <b>Director Control + 100% AutoPilot</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Join 1,500+ Creators on Telegram →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>Join 2,000+ Creators on Telegram →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
-  <p><b>3D worlds &amp; launch films, written in code.</b><br/>For investigations &amp; launches — zero AI glitches.</p>
+  <p><a href="https://github.com/kaomei/explainer-video"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><b>100+ viral YouTube &amp; 3D styles, written in code.</b><br/>1080p explainers &amp; launch films — $0 AI video cost.</p>
   <p>
-    • <b>100 Pure-Code 3D Worlds ($0 API)</b><br/>
-    • <b>1-Command Repo → 3D Launch Film</b><br/>
-    • <b>Native 16:9 &amp; 9:16 Precision QA</b>
+    • <b>100+ Top YouTube Channel Styles ($0 API)</b><br/>
+    • <b>1-Prompt Story or Repo → 1080p MP4</b><br/>
+    • <b>Native 16:9 &amp; 9:16 · Zero AI Glitches</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/"><b>Explore 100 Styles Live at 60fps →</b></a></p>
+  <p>🌐 <a href="https://kaomei.github.io/explainer-video/"><b>Browse 100+ Styles Live →</b></a></p>
   <div></div>
 </td>
 </tr>

@@ -42,18 +42,18 @@
     • <b>20+ 款高传播爆款角色画风</b><br/>
     • <b>导演精调 + 100% 全自动双模式</b>
   </p>
-  <p>💬 <a href="https://telegram.me/stickmanskill"><b>加入 1,500+ 人火柴人 Telegram 社区 →</b></a></p>
+  <p>💬 <a href="https://telegram.me/stickmanskill"><b>加入 2,000+ 人火柴人 Telegram 社区 →</b></a></p>
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.zh-CN.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
-  <p><b>纯代码书写的 3D 视界与产品发布大片。</b><br/>专为深度调查与产品发布打造，零 AI 乱码。</p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.zh-CN.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><b>纯代码复刻 100+ 油管顶流 3D 与动画大片。</b><br/>一句话直出 1080p 深度科普与产品发布片，零 AI 乱码。</p>
   <p>
-    • <b>100 款纯代码 3D 世界（$0 API）</b><br/>
-    • <b>一行命令把仓库变成 3D 发布片</b><br/>
-    • <b>原生 16:9 与 9:16 自动化质检</b>
+    • <b>100+ 油管高粉频道画风（共 132 款 · $0 API）</b><br/>
+    • <b>一句话或仓库直出 1080p 成片</b><br/>
+    • <b>原生 16:9 与 9:16 双画幅直出</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><b>打开 60fps 在线审片室预览 100 款风格 →</b></a></p>
+  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=zh-CN"><b>在线预览 100+ 款动态风格 →</b></a></p>
   <div></div>
 </td>
 </tr>
