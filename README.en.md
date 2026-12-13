@@ -37,7 +37,7 @@ If you believe creativity belongs in the open, hit **`Follow`** and walk this ro
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/kaomei/stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>One prompt in, finished story video out.</b><br/>Loved by <b>10,000+ ⭐</b> creators for faceless channels.</p>
   <p>
     • <b>Script → Voiced, Captioned Video</b><br/>

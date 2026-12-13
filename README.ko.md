@@ -37,7 +37,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.ko.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.ko.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>메시지 한 줄로 완성되는 2D 스토리 영상.</b><br/><b>10,000+ ⭐</b> 크리에이터가 선택한 스토리 채널 엔진.</p>
   <p>
     • <b>대본 → 내레이션·자막·SFX 완성본</b><br/>
