@@ -32,12 +32,12 @@ Si vous pensez que la créativité appartient au grand jour, cliquez sur **`Foll
 
 <table width="100%">
 <tr>
-<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.fr.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/README.fr.md">Explainer Video</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.fr.md">Stickman Video Director</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.fr.md">Explainer Video</a></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.fr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.fr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>Un prompt en entrée, un film 2D prêt à publier.</b><br/>Adopté par <b>10 000+ ⭐</b> créateurs faceless.</p>
   <p>
     • <b>Script → Vidéo doublée &amp; sous-titrée</b><br/>
@@ -48,7 +48,7 @@ Si vous pensez que la créativité appartient au grand jour, cliquez sur **`Foll
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/README.fr.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.fr.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
   <p><b>Mondes 3D &amp; films produits, écrits en code.</b><br/>Pour enquêtes &amp; SaaS — zéro texte déformé.</p>
   <p>
     • <b>100 mondes 3D pur code (0 $ d'API)</b><br/>

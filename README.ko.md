@@ -32,12 +32,12 @@
 
 <table width="100%">
 <tr>
-<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/README.ko.md">Explainer Video</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.ko.md">Stickman Video Director</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.ko.md">Explainer Video</a></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.ko.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.ko.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>메시지 한 줄로 완성되는 2D 스토리 영상.</b><br/><b>10,000+ ⭐</b> 크리에이터가 선택한 스토리 채널 엔진.</p>
   <p>
     • <b>대본 → 내레이션·자막·SFX 완성본</b><br/>
@@ -48,7 +48,7 @@
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/README.ko.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.ko.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
   <p><b>오직 코드로 구현한 3D 월드 &amp; 런칭 필름.</b><br/>심층 취재·런칭 특화, AI 텍스트 깨짐 제로.</p>
   <p>
     • <b>100가지 순수 코드 3D 월드 ($0 API)</b><br/>

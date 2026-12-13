@@ -32,12 +32,12 @@ Jika kamu percaya kreativitas seharusnya hidup di ruang terbuka, klik **`Follow`
 
 <table width="100%">
 <tr>
-<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.id.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/README.id.md">Explainer Video</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.id.md">Stickman Video Director</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.id.md">Explainer Video</a></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.id.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.id.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>Satu prompt masuk, video cerita 2D selesai.</b><br/>Dipakai <b>10.000+ ⭐</b> kreator channel faceless.</p>
   <p>
     • <b>Naskah → Video Bersuara &amp; Subtitle</b><br/>
@@ -48,7 +48,7 @@ Jika kamu percaya kreativitas seharusnya hidup di ruang terbuka, klik **`Follow`
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/README.id.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.id.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
   <p><b>Dunia 3D &amp; film rilis produk berbasis kode.</b><br/>Untuk investigasi &amp; rilis — tanpa teks rusak.</p>
   <p>
     • <b>100 Dunia 3D Kode Murni (API $0)</b><br/>

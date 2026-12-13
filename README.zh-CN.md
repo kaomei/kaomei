@@ -30,12 +30,12 @@
 
 <table width="100%">
 <tr>
-<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/README.zh-CN.md">Explainer Video</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md">Stickman Video Director</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.zh-CN.md">Explainer Video</a></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.zh-CN.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.zh-CN.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>发一句话进，完整 2D 故事成片直出。</b><br/>获 <b>10,000+ ⭐</b> 认可，专为故事与科普频道打造。</p>
   <p>
     • <b>文案直出配音、字幕与音效成片</b><br/>
@@ -46,7 +46,7 @@
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/README.zh-CN.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.zh-CN.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
   <p><b>纯代码书写的 3D 视界与产品发布大片。</b><br/>专为深度调查与产品发布打造，零 AI 乱码。</p>
   <p>
     • <b>100 款纯代码 3D 世界（$0 API）</b><br/>

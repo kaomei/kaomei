@@ -32,12 +32,12 @@ Yaratıcılığın açık dünyaya ait olduğuna inanıyorsan **`Follow`** buton
 
 <table width="100%">
 <tr>
-<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.tr.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/README.tr.md">Explainer Video</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.tr.md">Stickman Video Director</a></th>
+<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.tr.md">Explainer Video</a></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/README.tr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.tr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@40d28e51e64b864d2308d6a1b3a201a91592ba5c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>Tek komut girin, hazır 2D hikâye videosu alın.</b><br/>Faceless kanallar için <b>10.000+ ⭐</b> üretici tercihi.</p>
   <p>
     • <b>Senaryo → Sesli &amp; Altyazılı Video</b><br/>
@@ -48,7 +48,7 @@ Yaratıcılığın açık dünyaya ait olduğuna inanıyorsan **`Follow`** buton
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/README.tr.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.tr.md"><img src="https://kaomei.github.io/explainer-video/readme/trailer-hero.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
   <p><b>Kodla yazılmış 3D dünyalar ve lansmanlar.</b><br/>Araştırma ve SaaS için — sıfır bozuk AI yazısı.</p>
   <p>
     • <b>100 Saf Kodlu 3D Dünya ($0 API)</b><br/>
