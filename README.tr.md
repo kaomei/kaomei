@@ -32,12 +32,12 @@ Yaratıcılığın açık dünyaya ait olduğuna inanıyorsan **`Follow`** buton
 
 <table width="100%">
 <tr>
-<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.tr.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.tr.md">Explainer Video</a></th>
+<th width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md">Stickman Video Director</a></th>
+<th width="50%" align="center"><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.tr.md">Explainer Video</a></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.tr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>Tek komut girin, hazır 2D hikâye videosu alın.</b><br/>Faceless kanallar için <b>10.000+ ⭐</b> üretici tercihi.</p>
   <p>
     • <b>Senaryo → Sesli &amp; Altyazılı Video</b><br/>
@@ -48,14 +48,14 @@ Yaratıcılığın açık dünyaya ait olduğuna inanıyorsan **`Follow`** buton
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.tr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.tr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
   <p><b>Kodla yazılmış 100+ viral YouTube ve 3D stili.</b><br/>1080p anlatım ve lansman videoları — $0 yapay zeka video maliyeti.</p>
   <p>
     • <b>100+ Popüler YouTube Kanalı Stili ($0 API)</b><br/>
     • <b>Tek Komut veya Repo → 1080p MP4</b><br/>
     • <b>Yerel 16:9 &amp; 9:16 · Sıfır Bozuk AI Yazısı</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=tr"><b>100+ Stili Canlı İncele →</b></a></p>
+  <p>🌐 <a href="https://doorlessai.github.io/explainer-video/?lang=tr"><b>100+ Stili Canlı İncele →</b></a></p>
   <div></div>
 </td>
 </tr>

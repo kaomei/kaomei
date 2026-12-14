@@ -32,12 +32,12 @@
 
 <table width="100%">
 <tr>
-<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.ja.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.ja.md">Explainer Video</a></th>
+<th width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ja.md">Stickman Video Director</a></th>
+<th width="50%" align="center"><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.ja.md">Explainer Video</a></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.ja.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ja.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>ひと言送るだけで、完成された物語動画へ。</b><br/><b>10,000+ ⭐</b> 突破、顔出しなし解説チャンネルの定番。</p>
   <p>
     • <b>台本 → 音声・字幕・効果音まで一気通貫</b><br/>
@@ -48,14 +48,14 @@
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.ja.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.ja.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
   <p><b>100+ の人気 YouTube &amp; 3D 画風をコードで再現。</b><br/>1080p 解説動画・製品発表フィルムを API 費用 $0 で。</p>
   <p>
     • <b>100+ 人気 YouTube チャンネル画風（API $0）</b><br/>
     • <b>1プロンプト／Repo → 1080p MP4</b><br/>
     • <b>16:9 &amp; 9:16 ネイティブ対応・文字化けゼロ</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=ja"><b>100+ スタイルをライブプレビュー →</b></a></p>
+  <p>🌐 <a href="https://doorlessai.github.io/explainer-video/?lang=ja"><b>100+ スタイルをライブプレビュー →</b></a></p>
   <div></div>
 </td>
 </tr>

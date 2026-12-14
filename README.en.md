@@ -32,12 +32,12 @@ If you believe creativity belongs in the open, hit **`Follow`** and walk this ro
 
 <table width="100%">
 <tr>
-<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video">Explainer Video</a></th>
+<th width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director">Stickman Video Director</a></th>
+<th width="50%" align="center"><a href="https://github.com/doorlessai/explainer-video">Explainer Video</a></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/doorlessai/stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>One prompt in, finished story video out.</b><br/>Loved by <b>10,000+ ⭐</b> creators for faceless channels.</p>
   <p>
     • <b>Script → Voiced, Captioned Video</b><br/>
@@ -48,14 +48,14 @@ If you believe creativity belongs in the open, hit **`Follow`** and walk this ro
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><a href="https://github.com/doorlessai/explainer-video"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
   <p><b>100+ viral YouTube &amp; 3D styles, written in code.</b><br/>1080p explainers &amp; launch films — $0 AI video cost.</p>
   <p>
     • <b>100+ Top YouTube Channel Styles ($0 API)</b><br/>
     • <b>1-Prompt Story or Repo → 1080p MP4</b><br/>
     • <b>Native 16:9 &amp; 9:16 · Zero AI Glitches</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/"><b>Browse 100+ Styles Live →</b></a></p>
+  <p>🌐 <a href="https://doorlessai.github.io/explainer-video/"><b>Browse 100+ Styles Live →</b></a></p>
   <div></div>
 </td>
 </tr>

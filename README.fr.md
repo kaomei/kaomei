@@ -32,12 +32,12 @@ Si vous pensez que la créativité appartient au grand jour, cliquez sur **`Foll
 
 <table width="100%">
 <tr>
-<th width="50%" align="center"><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.fr.md">Stickman Video Director</a></th>
-<th width="50%" align="center"><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.fr.md">Explainer Video</a></th>
+<th width="50%" align="center"><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.fr.md">Stickman Video Director</a></th>
+<th width="50%" align="center"><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.fr.md">Explainer Video</a></th>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/stickman-video-director/blob/main/docs/i18n/README.fr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
+  <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.fr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
   <p><b>Un prompt en entrée, un film 2D prêt à publier.</b><br/>Adopté par <b>10 000+ ⭐</b> créateurs faceless.</p>
   <p>
     • <b>Script → Vidéo doublée &amp; sous-titrée</b><br/>
@@ -48,14 +48,14 @@ Si vous pensez que la créativité appartient au grand jour, cliquez sur **`Foll
   <div></div>
 </td>
 <td width="50%" valign="top">
-  <p><a href="https://github.com/kaomei/explainer-video/blob/main/docs/i18n/README.fr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
+  <p><a href="https://github.com/doorlessai/explainer-video/blob/main/docs/i18n/README.fr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@5a9194becb35673b03a2ad56806d1459b9789af4/assets/explainer-trailer.webp" width="100%" alt="Explainer Video — Official Launch Trailer" /></a></p>
   <p><b>100+ styles YouTube &amp; 3D viraux, écrits en code.</b><br/>Vidéos explicatives &amp; lancements 1080p — 0 $ d'API vidéo IA.</p>
   <p>
     • <b>100+ styles de grandes chaînes YouTube (0 $ API)</b><br/>
     • <b>1 prompt ou Repo → MP4 1080p</b><br/>
     • <b>16:9 &amp; 9:16 natif · Zéro bug de texte IA</b>
   </p>
-  <p>🌐 <a href="https://kaomei.github.io/explainer-video/?lang=fr"><b>Parcourir 100+ styles en direct →</b></a></p>
+  <p>🌐 <a href="https://doorlessai.github.io/explainer-video/?lang=fr"><b>Parcourir 100+ styles en direct →</b></a></p>
   <div></div>
 </td>
 </tr>
