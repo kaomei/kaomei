@@ -38,7 +38,7 @@ Yaratıcılığın açık dünyaya ait olduğuna inanıyorsan **`Follow`** buton
 <tr>
 <td width="50%" valign="top">
   <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
-  <p><b>Tek komut girin, hazır 2D hikâye videosu alın.</b><br/>Faceless kanallar için <b>10.000+ ⭐</b> üretici tercihi.</p>
+  <p><b>Tek komut girin, hazır 2D hikâye videosu alın.</b><br/>Faceless kanallar için <b>13.000+ ⭐</b> üretici tercihi.</p>
   <p>
     • <b>Senaryo → Sesli &amp; Altyazılı Video</b><br/>
     • <b>20+ Viral 2D Karakter Stili</b><br/>

@@ -38,7 +38,7 @@ Si vous pensez que la créativité appartient au grand jour, cliquez sur **`Foll
 <tr>
 <td width="50%" valign="top">
   <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.fr.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
-  <p><b>Un prompt en entrée, un film 2D prêt à publier.</b><br/>Adopté par <b>10 000+ ⭐</b> créateurs faceless.</p>
+  <p><b>Un prompt en entrée, un film 2D prêt à publier.</b><br/>Adopté par <b>13 000+ ⭐</b> créateurs faceless.</p>
   <p>
     • <b>Script → Vidéo doublée &amp; sous-titrée</b><br/>
     • <b>20+ styles de personnages 2D viraux</b><br/>

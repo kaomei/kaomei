@@ -38,7 +38,7 @@
 <tr>
 <td width="50%" valign="top">
   <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ko.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
-  <p><b>메시지 한 줄로 완성되는 2D 스토리 영상.</b><br/><b>10,000+ ⭐</b> 크리에이터가 선택한 스토리 채널 엔진.</p>
+  <p><b>메시지 한 줄로 완성되는 2D 스토리 영상.</b><br/><b>13,000+ ⭐</b> 크리에이터가 선택한 스토리 채널 엔진.</p>
   <p>
     • <b>대본 → 내레이션·자막·SFX 완성본</b><br/>
     • <b>20가지 이상의 바이럴 2D 화풍</b><br/>

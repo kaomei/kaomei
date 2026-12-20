@@ -38,7 +38,7 @@ Jika kamu percaya kreativitas seharusnya hidup di ruang terbuka, klik **`Follow`
 <tr>
 <td width="50%" valign="top">
   <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.id.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
-  <p><b>Satu prompt masuk, video cerita 2D selesai.</b><br/>Dipakai <b>10.000+ ⭐</b> kreator channel faceless.</p>
+  <p><b>Satu prompt masuk, video cerita 2D selesai.</b><br/>Dipakai <b>13.000+ ⭐</b> kreator channel faceless.</p>
   <p>
     • <b>Naskah → Video Bersuara &amp; Subtitle</b><br/>
     • <b>20+ Gaya Karakter 2D Viral</b><br/>

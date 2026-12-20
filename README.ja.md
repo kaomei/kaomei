@@ -38,7 +38,7 @@
 <tr>
 <td width="50%" valign="top">
   <p><a href="https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ja.md"><img src="https://cdn.jsdelivr.net/gh/kaomei/kaomei@4c6719bb73be239c2031bf51ea7328024263482c/assets/stickman-trailer.webp" width="100%" alt="Stickman Video Director — Official Showreel" /></a></p>
-  <p><b>ひと言送るだけで、完成された物語動画へ。</b><br/><b>10,000+ ⭐</b> 突破、顔出しなし解説チャンネルの定番。</p>
+  <p><b>ひと言送るだけで、完成された物語動画へ。</b><br/><b>13,000+ ⭐</b> 突破、顔出しなし解説チャンネルの定番。</p>
   <p>
     • <b>台本 → 音声・字幕・効果音まで一気通貫</b><br/>
     • <b>20種類以上のバズ 2D キャラ画風</b><br/>
